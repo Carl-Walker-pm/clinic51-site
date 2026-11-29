@@ -1,4 +1,4 @@
-:HL["/club/_next/static/chunks/12w99f9h637wu.css","style"]
+:HL["/club/_next/static/chunks/13yrk1m47e3bj.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"division","t":"d","k":"digital-worlds","s":[]},"h":65632,"c":"$Q2"}]]
-0:{"b":"7HE4muXtfZci16JSPZbLP","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"fcSx9v2XpWRrW8f0jzcrv","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
