@@ -1,0 +1,130 @@
+/* Clinic 51 Art page. System fonts only. No outside requests. */
+
+.hero h1 {
+  width: fit-content;
+  max-width: 100%;
+}
+
+.hero-art {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+  height: auto;
+  margin: 1.75rem auto 0;
+}
+
+.disclaimer {
+  margin: 0;
+}
+
+.disclaimer .notice {
+  margin: 0;
+  padding: 1.1rem 1.2rem;
+  border: 2px solid #E8C658;
+  border-radius: 12px;
+  max-width: 44rem;
+}
+
+.disclaimer .notice p {
+  margin: 0 0 0.7rem;
+  font-weight: 600;
+}
+
+.disclaimer .notice p:last-child {
+  margin-bottom: 0;
+  font-weight: 400;
+  color: #D9CFE6;
+}
+
+#about p {
+  margin: 0;
+  max-width: 44rem;
+}
+
+.soon {
+  background: #E8C658;
+  color: #1B0B2E;
+  border-radius: 16px;
+  padding: 1.75rem 1.5rem;
+}
+
+.soon h2 {
+  color: #1B0B2E;
+  margin-bottom: 0.5rem;
+}
+
+.soon p {
+  margin: 0;
+}
+
+/* Service cards stay easy to extend.
+   Small screens: one column.
+   From 700px: two columns, with a leftover last card centered.
+   From 801px: three columns on a 12-column grid, with one or
+   two leftover cards centered in the last row (works for 5, 7, 8…). */
+
+@media (min-width: 700px) {
+  .soon {
+    padding: 2.25rem 2rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .cards li,
+  .cards li:last-child {
+    grid-column: auto;
+    width: auto;
+    max-width: none;
+    justify-self: stretch;
+  }
+
+  .cards li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    max-width: calc((100% - 1.25rem) / 2);
+    justify-self: center;
+  }
+}
+
+@media (min-width: 801px) {
+  .hero-art {
+    max-width: 44rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(12, 1fr);
+  }
+
+  .cards li,
+  .cards li:last-child {
+    grid-column: span 4;
+    width: auto;
+    max-width: none;
+    justify-self: stretch;
+  }
+
+  /* One leftover card (1, 4, 7, 10…): center it */
+  .cards li:last-child:nth-child(3n + 1) {
+    grid-column: 5 / span 4;
+    max-width: none;
+    justify-self: stretch;
+  }
+
+  /* Two leftover cards (2, 5, 8, 11…): center the pair */
+  .cards li:nth-last-child(2):nth-child(3n + 1) {
+    grid-column: 3 / span 4;
+  }
+
+  .cards li:last-child:nth-child(3n + 2) {
+    grid-column: 7 / span 4;
+    max-width: none;
+    justify-self: stretch;
+  }
+}
+
+.card .note {
+  margin-top: 0.65rem;
+  font-size: 0.9rem;
+}
