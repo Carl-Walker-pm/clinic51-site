@@ -1,0 +1,157 @@
+/* Clinic 51 Pets page. System fonts only. No outside requests. */
+/* Keeps the site header, footer, and purple/gold identity.
+   Main content uses warmer, rounder, child-friendly shapes and type. */
+
+main {
+  font-size: 1.1875rem;
+  line-height: 1.7;
+}
+
+.hero h1 {
+  width: fit-content;
+  max-width: 100%;
+  font-size: 2.5rem;
+}
+
+.lead {
+  max-width: 40rem;
+  font-size: 1.3rem;
+}
+
+.disclaimer {
+  margin: 1.25rem 0 0;
+  padding: 1rem 1.15rem;
+  border: 2px solid #E8C658;
+  border-radius: 20px;
+  max-width: 42rem;
+}
+
+.disclaimer p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.hero-art {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  height: auto;
+  margin: 1.75rem auto 0;
+}
+
+#about p,
+.kind-lead {
+  margin: 0 0 1.25rem;
+  max-width: 46rem;
+}
+
+#about p {
+  margin-bottom: 0;
+}
+
+.kind-list,
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.kind-list li,
+.card {
+  background: #FFF6EA;
+  color: #1B0B2E;
+  border: 2px solid #E8C658;
+  border-radius: 24px;
+  padding: 1.35rem 1.25rem;
+  overflow-wrap: break-word;
+}
+
+.kind-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.kind-list svg,
+.card svg {
+  display: block;
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.kind-list h3,
+.card h3 {
+  color: #3A2257;
+  margin: 0 0 0.3rem;
+  font-size: 1.35rem;
+}
+
+.kind-list p,
+.card p {
+  margin: 0;
+  color: #1B0B2E;
+}
+
+.card svg {
+  margin-bottom: 0.85rem;
+}
+
+.soon {
+  background: #E8C658;
+  color: #1B0B2E;
+  border-radius: 24px;
+  padding: 1.75rem 1.5rem;
+}
+
+.soon h2 {
+  color: #1B0B2E;
+  margin-bottom: 0.5rem;
+}
+
+.soon p {
+  margin: 0;
+}
+
+@media (max-width: 389px) {
+  .hero h1 { font-size: 2.05rem; }
+  .lead { font-size: 1.2rem; }
+}
+
+@media (min-width: 700px) {
+  .hero h1 { font-size: 3.25rem; }
+
+  /* Override the shared landing page 2-column card rule up to 800 px. */
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .cards li:last-child {
+    grid-column: auto;
+    max-width: none;
+    width: auto;
+    justify-self: stretch;
+  }
+
+  .soon {
+    padding: 2.25rem 2rem;
+  }
+}
+
+@media (min-width: 801px) {
+  .kind-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  .hero-art {
+    max-width: 32rem;
+  }
+}
