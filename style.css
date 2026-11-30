@@ -235,3 +235,26 @@ footer p { margin: 0.3rem 0; }
   .steps li p { grid-column: auto; }
   .booking { padding: 2.25rem 2rem; }
 }
+
+footer .site-pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.15rem;
+  list-style: none;
+  margin: 0.85rem 0 0;
+  padding: 0;
+}
+
+footer .site-pages a {
+  color: #E8C658;
+  text-decoration: none;
+}
+
+footer .site-pages a:hover,
+footer .site-pages a:focus-visible {
+  text-decoration: underline;
+}
+
+footer .site-pages a[aria-current="page"] {
+  font-weight: 700;
+}
