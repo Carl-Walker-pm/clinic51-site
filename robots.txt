@@ -1,0 +1,3 @@
+# Pages on this site use a noindex meta tag.
+User-agent: *
+Allow: /
