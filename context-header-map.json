@@ -1423,5 +1423,45 @@
       "alt": "Engraved illustration of an open atlas showing a wordless house plan, a star-shaped compass, an inkwell, and drawing compasses.",
       "footer_alt": "Engraved illustration of a dark invented observatory hall, with column bases, a night sky and faint orbit lines, and a distant arched doorway. Illustration: AI-generated."
     }
+  },
+  "/prana/": {
+    "crumbs": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        null,
+        "Prana"
+      ]
+    ],
+    "part_of": [
+      "/map/",
+      "The folio of Clinic 51"
+    ],
+    "hatnote": "This page describes Prana, a guided hour of slow breathing held as a concept by Clinic 51. Not medical treatment. For the present state of booking, see <a href=\"/booking/\">Booking</a>.",
+    "related": [
+      [
+        "/booking/",
+        "Booking"
+      ],
+      [
+        "/the-house/",
+        "The House"
+      ],
+      [
+        "/vienna/",
+        "The Project Vienna"
+      ],
+      [
+        "/map/",
+        "Site map"
+      ]
+    ],
+    "banner": {
+      "slug": "prana",
+      "alt": "Flat gold line drawing of a hook hanging on a short chain above two thin gold wave lines, on a sand and pale sage background with pale leaf sprigs at the edges.",
+      "footer_alt": "Thin gold rule with a small gold hook inside a circle at the centre, pale leaf sprigs at each end, on a sand background."
+    }
   }
 }

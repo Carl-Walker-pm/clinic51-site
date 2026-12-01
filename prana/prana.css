@@ -1,0 +1,80 @@
+/* Prana. Adds to /style.css. Calm sage, ivory and gold. Original, CC0. No outside requests. */
+body.prana {
+  --p-green: #2F4A3A;
+  --p-green-deep: #223829;
+  --p-sage: #D6DBC6;
+  --p-sage-soft: #E4E8D6;
+  --p-sand: #F2ECD9;
+  --p-gold: #B8912F;
+  --p-gold-ink: #7A5C12;
+  --p-gold-light: #D4AF55;
+  background-color: var(--p-sand);
+  background-image: none;
+  color: var(--p-green-deep);
+  border-top-color: var(--p-gold);
+}
+
+body.prana header.site,
+body.prana footer { background: var(--p-green); color: #F4ECD8; border-color: var(--p-gold); }
+body.prana footer p, body.prana footer li, body.prana footer .note { color: #E9DDBF; }
+body.prana footer .site-pages a, body.prana header.site nav a:hover { color: var(--p-gold-light); }
+body.prana .page-banner { background: var(--p-sand); border-bottom: 1px solid var(--p-gold); }
+body.prana .page-footer-art { background: var(--p-sand); }
+body.prana .context-header { background: var(--p-sage-soft); border-bottom: 1px solid var(--p-green); }
+body.prana .context-header a { color: var(--p-green); text-decoration-color: var(--p-gold-ink); }
+body.prana .ctx-crumbs [aria-current="page"] span, body.prana .ctx-part { color: var(--p-green); }
+body.prana main a { color: var(--p-green); text-decoration-color: var(--p-gold); text-underline-offset: 0.2em; }
+body.prana main a:hover { color: var(--p-green-deep); }
+body.prana h1, body.prana h2, body.prana h3 { color: var(--p-green); }
+body.prana main p, body.prana main li { color: var(--p-green-deep); }
+
+/* Hero */
+.prana-hero { text-align: center; padding: 3.25rem 0 2.5rem; background: linear-gradient(180deg, var(--p-sand) 0%, var(--p-sage-soft) 100%); }
+.prana-hero .wrap { max-width: 46rem; }
+.prana-eyebrow { margin: 0 0 0.75rem; font-family: Cinzel, "Times New Roman", serif; font-size: 0.82rem !important; letter-spacing: 0.28em; color: var(--p-gold-ink) !important; }
+.prana-hero h1 { margin: 0 0 0.6rem; font-size: clamp(2.6rem, 8vw, 4.4rem); letter-spacing: 0.12em; }
+.prana-hero h1::after { content: none !important; display: none !important; }
+.prana-line { margin: 0 0 0.5rem; font-size: clamp(1.3rem, 4.2vw, 1.75rem) !important; font-style: italic; color: var(--p-green) !important; }
+.prana-sub { margin: 0 0 1.75rem; font-family: Cinzel, "Times New Roman", serif; font-size: 0.9rem !important; letter-spacing: 0.2em; color: var(--p-gold-ink) !important; }
+.prana-disclaimer { max-width: 38rem; margin: 0 auto 1.75rem; padding: 0.9rem 1.2rem; border: 1px solid var(--p-gold); border-radius: 2px; background: rgba(255, 255, 255, 0.35); }
+.prana-disclaimer p { margin: 0 !important; font-size: 1.1rem !important; font-weight: 500 !important; line-height: 1.55 !important; }
+
+.prana-toc ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.4rem; }
+.prana-toc li { margin: 0; }
+.prana-toc a { font-family: Cinzel, "Times New Roman", serif; font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; padding: 0.35rem 0; border-bottom: 1px solid var(--p-gold); }
+
+/* Movements */
+.prana-move { padding: 3.25rem 0; background: var(--p-sand); border-top: 1px solid rgba(184, 145, 47, 0.45); }
+.prana-move.prana-alt { background: var(--p-sage-soft); }
+.prana-move .wrap { max-width: 44rem; }
+.prana-num { margin: 0 0 0.25rem; font-family: Cinzel, "Times New Roman", serif; font-size: 2.4rem !important; line-height: 1; letter-spacing: 0.06em; color: var(--p-gold-ink) !important; }
+.prana-move h2 { margin: 0 0 1.25rem; font-size: clamp(1.5rem, 5vw, 2.1rem); letter-spacing: 0.05em; }
+.prana-move h3 { margin: 1.75rem 0 0.6rem; font-size: 1.1rem; letter-spacing: 0.08em; }
+.prana-move p { margin: 0 0 1.1rem; max-width: 40rem; }
+.prana-quote { margin: 1.75rem 0 0; padding: 0.4rem 0 0.4rem 1.25rem; border-left: 3px solid var(--p-gold); }
+.prana-quote p { margin: 0 !important; font-size: 1.45rem !important; font-style: italic; color: var(--p-green) !important; line-height: 1.5 !important; }
+.prana-saveline { font-style: italic; color: var(--p-green) !important; border-top: 1px solid var(--p-gold); padding-top: 1rem; margin-top: 1.5rem !important; }
+
+.prana-steps { counter-reset: step; list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; gap: 0.7rem; }
+.prana-steps li { counter-increment: step; position: relative; padding: 0.85rem 1rem 0.85rem 3.4rem; background: #F8F3E4; border: 1px solid var(--p-gold); border-radius: 2px; margin: 0; }
+.prana-steps li::before { content: counter(step); position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); font-family: Cinzel, "Times New Roman", serif; font-size: 1.5rem; color: var(--p-gold-ink); }
+
+.prana-list { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.6rem; }
+.prana-list li { position: relative; padding-left: 1.5rem; margin: 0; }
+.prana-list li::before { content: ""; position: absolute; left: 0.2rem; top: 0.72em; width: 0.45rem; height: 0.45rem; background: var(--p-gold); transform: rotate(45deg); }
+
+/* Booking */
+.prana-book { text-align: center; }
+.prana-book .wrap { max-width: 36rem; }
+.prana-book p { margin-left: auto; margin-right: auto; }
+.prana-price { font-family: Cinzel, "Times New Roman", serif; font-size: 1.5rem !important; letter-spacing: 0.06em; color: var(--p-green) !important; }
+#price-slot { display: inline-block; padding: 0.3rem 1rem; border-bottom: 2px solid var(--p-gold); }
+.prana-btn { display: inline-block; min-height: 2.75rem; padding: 0.75rem 1.9rem; background: var(--p-green); color: #F4ECD8 !important; border: 1px solid var(--p-gold); border-radius: 2px; font-family: Cinzel, "Times New Roman", serif; font-size: 0.95rem; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none !important; }
+.prana-btn:hover, .prana-btn:focus-visible { background: var(--p-green-deep); color: #F4ECD8 !important; outline: 3px solid var(--p-gold-light); outline-offset: 3px; }
+.prana-small { font-size: 1rem !important; }
+
+/* See also and footer */
+body.prana .see-also { background: var(--p-sand); }
+body.prana .see-also h2 { color: var(--p-green); }
+.prana-fine { font-size: 0.85rem !important; line-height: 1.55; max-width: 44rem; }
+body.prana .imp-footer-marks { display: none; }
