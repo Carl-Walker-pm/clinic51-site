@@ -1,0 +1,166 @@
+/* Hico Motoclub page. System fonts only. No outside requests. */
+/* Adds to ../style.css; clinic 51 colours and type stay the same. */
+
+.fiction-banner {
+  background: #E8C658;
+  color: #1B0B2E;
+  padding: 1.1rem 0 1.2rem;
+  border-bottom: 1px solid #5A3A7A;
+}
+
+.fiction-label {
+  margin: 0 0 0.25rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.fiction-note {
+  margin: 0;
+  font-weight: 600;
+  max-width: 40rem;
+}
+
+.guide {
+  padding-bottom: 2rem;
+}
+
+.guide .wrap {
+  overflow-wrap: break-word;
+}
+
+.cover,
+.hero-fig {
+  margin: 1.75rem 0 0;
+  padding: 0;
+}
+
+.cover {
+  margin-top: 1.75rem;
+  margin-bottom: 0;
+}
+
+.cover img,
+.hero-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: 12px;
+  border: 1px solid #5A3A7A;
+  background: #2A1545;
+}
+
+figcaption {
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+  color: #D9CFE6;
+}
+
+.guide-body {
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+}
+
+.guide-body h1 {
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #E8C658;
+  max-width: none;
+}
+
+.guide-body section {
+  padding: 0 0 2rem;
+  border-bottom: none;
+}
+
+.guide-body section:last-child {
+  padding-bottom: 0;
+}
+
+.guide-body p {
+  margin: 0 0 1rem;
+  max-width: 40rem;
+}
+
+.guide-body ul,
+.guide-body ol {
+  margin: 0 0 0.25rem;
+  padding-left: 1.35rem;
+  max-width: 40rem;
+}
+
+.guide-body li {
+  margin: 0 0 0.45rem;
+}
+
+.guide-body li:last-child {
+  margin-bottom: 0;
+}
+
+.character-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.character .hero-fig {
+  margin: 0;
+  max-width: 22rem;
+}
+
+.character-copy p {
+  margin-top: 0;
+}
+
+.character-copy ul {
+  margin-bottom: 0;
+}
+
+@media (max-width: 389px) {
+  .fiction-label { font-size: 1.2rem; }
+  .guide-body { padding-top: 1.5rem; }
+}
+
+@media (min-width: 700px) {
+  .character-grid {
+    grid-template-columns: minmax(12rem, 16.5rem) 1fr;
+    gap: 1.75rem 2rem;
+    align-items: start;
+  }
+
+  .character .hero-fig {
+    max-width: none;
+  }
+
+  .guide-body h1 {
+    font-size: 3rem;
+  }
+}
+
+.page-nav {
+  border-bottom: 1px solid #5A3A7A;
+  padding: 0.85rem 0;
+}
+
+.page-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.page-nav a {
+  color: #F5F0E6;
+  text-decoration: none;
+}
+
+.page-nav a:hover,
+.page-nav a:focus-visible {
+  color: #E8C658;
+  text-decoration: underline;
+}
