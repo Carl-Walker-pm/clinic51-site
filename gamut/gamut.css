@@ -64,6 +64,19 @@ section {
   max-width: 40rem;
   height: auto;
   margin: 1.75rem auto 0;
+  padding: 0;
+}
+
+.hero-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-art figcaption {
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+  color: #5C5852;
 }
 
 .disclaimer {
