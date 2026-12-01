@@ -1,0 +1,294 @@
+/* The Project Vienna. Adds to /style.css. Original, CC0. No outside requests. */
+
+.vienna-sub {
+  max-width: 40rem;
+  margin: 0 auto 1.5rem;
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.98rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.7;
+  color: var(--imp-gold-light, #D4AF55);
+}
+
+.vienna-hero .disclaimer {
+  max-width: 44rem;
+  margin: 2rem auto 0;
+  padding: 1.1rem 1.3rem;
+  border: 1px solid var(--imp-gold, #B8912F);
+  border-radius: 2px;
+  text-align: left;
+}
+
+.vienna-hero .disclaimer p { margin: 0 0 0.5rem; max-width: none; }
+.vienna-hero .disclaimer p:last-child { margin-bottom: 0; }
+
+.vienna-toc { margin: 2rem auto 0; max-width: 44rem; }
+
+.vienna-toc ol {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: toc;
+}
+
+.vienna-toc li { counter-increment: toc; }
+
+.vienna-toc li a {
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.vienna-toc li a::before {
+  content: counter(toc) ". ";
+  color: var(--imp-gold, #B8912F);
+}
+
+.vienna-section .wrap > p,
+.vienna-section .wrap > ul,
+.vienna-section .wrap > ol { margin-left: 0; margin-right: 0; }
+
+.vienna-section h2 { margin-bottom: 1.5rem; }
+
+.vienna-section p { margin: 0 0 1.25rem; }
+
+.vienna-list,
+.vienna-steps,
+.vienna-levels,
+.vienna-decades,
+.vienna-certainty {
+  list-style: none;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  max-width: var(--imp-measure, 42rem);
+}
+
+.vienna-list li {
+  position: relative;
+  margin: 0 0 0.95rem;
+  padding-left: 1.5rem;
+  line-height: 1.7;
+}
+
+.vienna-list li::before {
+  content: "";
+  position: absolute;
+  left: 0.15rem;
+  top: 0.78em;
+  width: 0.4rem;
+  height: 0.4rem;
+  background: var(--imp-gold, #B8912F);
+  transform: rotate(45deg);
+}
+
+.vienna-list li strong,
+.vienna-certainty li strong,
+.vienna-levels li strong {
+  font-weight: 600;
+  color: var(--imp-gold-light, #D4AF55);
+}
+
+.vienna-steps {
+  counter-reset: vstep;
+  max-width: none;
+  display: grid;
+  gap: 0.35rem 2.5rem;
+  grid-template-columns: 1fr;
+}
+
+.vienna-steps li {
+  counter-increment: vstep;
+  display: grid;
+  grid-template-columns: 2.4rem 1fr;
+  align-items: baseline;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(184, 145, 47, 0.3);
+  line-height: 1.55;
+}
+
+.vienna-steps li::before {
+  content: counter(vstep, decimal-leading-zero);
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  color: var(--imp-gold-light, #D4AF55);
+}
+
+.vienna-certainty { counter-reset: vcert; }
+
+.vienna-certainty li {
+  counter-increment: vcert;
+  position: relative;
+  margin: 0 0 1rem;
+  padding: 0.2rem 0 0.2rem 3rem;
+  line-height: 1.7;
+}
+
+.vienna-certainty li::before {
+  content: counter(vcert, upper-roman);
+  position: absolute;
+  left: 0;
+  top: 0.2rem;
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  color: var(--imp-gold, #B8912F);
+}
+
+.vienna-levels li {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  gap: 0 0.75rem;
+  margin: 0 0 1rem;
+  padding: 0 0 1rem;
+  border-bottom: 1px solid rgba(184, 145, 47, 0.3);
+  line-height: 1.7;
+}
+
+.vienna-levels li .lvl {
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 1rem;
+  letter-spacing: 0.06em;
+  color: var(--imp-gold-light, #D4AF55);
+}
+
+.vienna-decades {
+  display: grid;
+  gap: 1.5rem;
+  max-width: none;
+}
+
+.vienna-decades li {
+  background: var(--imp-navy, #14213D);
+  border: 1px solid var(--imp-gold, #B8912F);
+  border-radius: 2px;
+  padding: 1.75rem 1.6rem 1.5rem;
+}
+
+.vienna-decades .yrs {
+  margin: 0 0 0.35rem;
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--imp-gold-light, #D4AF55);
+}
+
+.vienna-decades h3 { margin: 0 0 0.85rem; }
+.vienna-decades p { margin: 0; max-width: none; }
+
+.vienna-systems { grid-template-columns: 1fr; }
+
+.vienna-systems .card { padding: 1.75rem 1.5rem 1.6rem; }
+
+.vienna-systems .vtag {
+  margin: 0 0 0.5rem;
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--imp-gold-light, #D4AF55);
+}
+
+.vienna-systems h3 { margin: 0 0 0.75rem; }
+
+.vienna-systems .vnote {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--imp-parchment, #E9DDBF);
+}
+
+.vienna-later {
+  background: #B8912F;
+  color: #0B1328;
+  border-radius: 2px;
+  padding: 1.6rem 1.5rem;
+  max-width: 44rem;
+}
+
+.vienna-later h3 { color: #0B1328; margin: 0 0 0.5rem; }
+.vienna-later p { margin: 0; color: #0B1328; max-width: none; }
+
+@media (min-width: 700px) {
+  .vienna-systems { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .vienna-steps { grid-template-columns: repeat(2, 1fr); }
+  .vienna-decades li { padding: 2rem 2rem 1.75rem; }
+}
+
+@media (max-width: 480px) {
+  .vienna-sub { font-size: 0.82rem; letter-spacing: 0.09em; }
+  .vienna-toc ol { gap: 0.4rem 1rem; }
+}
+
+/* Keep the ten systems in two even columns on wide screens. */
+@media (min-width: 700px) {
+  .vienna-systems > li,
+  .vienna-systems > li:nth-child(n),
+  .vienna-systems > li:last-child,
+  .vienna-systems > li:nth-last-child(2) {
+    grid-column: auto;
+    width: auto;
+    max-width: none;
+    justify-self: stretch;
+  }
+}
+
+/* Copy v2: hypothesis labels, level labels, and empty image slots. */
+.vienna-decades .hyp,
+.vienna-hyp {
+  margin: 0 0 0.75rem;
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--imp-gold-light, #D4AF55);
+}
+.vienna-decades h3 { margin: 0 0 0.35rem; }
+.hyp-inline {
+  display: inline-block;
+  margin-left: 0.35rem;
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--imp-gold-light, #D4AF55);
+}
+.vienna-levels li { grid-template-columns: 4.6rem 1fr; }
+.vienna-slot[hidden] { display: none; }
+.vienna-slot { margin: 0 0 1.5rem; }
+.vienna-slot img { display: block; max-width: 100%; height: auto; }
+.vienna-slot figcaption { margin: 0.5rem 0 0; font-size: 0.9rem; }
+.vienna-closing { font-style: italic; color: var(--imp-gold-light, #D4AF55); }
+.vienna-later h2 { color: #0B1328; margin: 0 0 0.5rem; font-size: 1.25rem; }
+.vienna-hero .disclaimer p { max-width: none; }
+
+/* Sections 8 to 12 */
+.vnote { margin: 0 0 0.6rem; font-style: italic; font-size: 0.98rem; color: var(--imp-parchment, #E9DDBF); }
+.vienna-cols { max-width: none; display: grid; gap: 0 2.5rem; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .vienna-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.vienna-viz { margin: 2rem auto 1.5rem; max-width: 34rem; padding: 0; }
+.vienna-viz .vienna-svg { display: block; width: 100%; height: auto; }
+.vienna-viz figcaption { margin: 0.75rem 0 0; font-size: 0.95rem; text-align: center; }
+.vienna-legend { list-style: none; margin: 0 auto 1.5rem; padding: 0; max-width: 34rem; display: grid; gap: 0.35rem 2rem; grid-template-columns: 1fr; font-size: 1rem; }
+@media (min-width: 700px) { .vienna-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.vienna-legend .vl { display: inline-block; min-width: 1.4rem; font-family: Cinzel, "Times New Roman", serif; color: var(--imp-gold-light, #D4AF55); }
+.vienna-goal { font-style: italic; font-size: 1.2rem; line-height: 1.7; color: var(--imp-gold-light, #D4AF55); margin-top: 2rem; }
+.vienna-signoff { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--imp-gold, #B8912F); font-family: Cinzel, "Times New Roman", serif; font-size: 0.85rem; letter-spacing: 0.12em; line-height: 1.8; color: var(--imp-ivory, #F4ECD8); max-width: none; }
+@media (max-width: 480px) { .vienna-signoff { font-size: 0.74rem; letter-spacing: 0.08em; } }
+
+
+/* Image labels, the master map page */
+.vienna-map-legend { max-width: 44rem; margin: 0 auto; }
+.vienna-map-legend p { margin: 0 0 1rem; }
+.vienna-map-legend a { color: var(--imp-gold-light, #D4AF55); }
+.vienna-map-back { margin-top: 2rem; font-family: Cinzel, "Times New Roman", serif; letter-spacing: 0.06em; }
+.vienna-map-chart { margin: 2rem auto; max-width: 38rem; }
+.vienna-map-chart .vienna-svg { display: block; width: 100%; height: auto; }
+.vienna-map-chart figcaption { margin: 0.75rem 0 0; font-size: 0.95rem; text-align: center; }

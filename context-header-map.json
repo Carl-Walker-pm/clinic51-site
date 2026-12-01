@@ -1335,5 +1335,83 @@
         "The House"
       ]
     ]
+  },
+  "/vienna/": {
+    "crumbs": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        null,
+        "The Project Vienna"
+      ]
+    ],
+    "part_of": [
+      "/map/",
+      "The folio of Clinic 51"
+    ],
+    "hatnote": "This page describes The Project Vienna, a fifty-year program of research and development, as a concept held by Clinic 51. For the neighbouring hall of research and learning, see <a href=\"/club/\">Club51</a>.",
+    "related": [
+      [
+        "/vienna/map/",
+        "The Master Map"
+      ],
+      [
+        "/club/",
+        "Club51"
+      ],
+      [
+        "/the-house/",
+        "The House"
+      ],
+      [
+        "/estate/",
+        "Estate"
+      ],
+      [
+        "/map/",
+        "Site map"
+      ]
+    ]
+  },
+  "/vienna/map/": {
+    "crumbs": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/vienna/",
+        "The Project Vienna"
+      ],
+      [
+        null,
+        "The Master Map"
+      ]
+    ],
+    "part_of": [
+      "/vienna/",
+      "The Project Vienna"
+    ],
+    "hatnote": "This page is the master map of The Project Vienna, a fifty-year program of research and development held as a concept by Clinic 51. For the full account, see <a href=\"/vienna/\">The Project Vienna</a>.",
+    "related": [
+      [
+        "/vienna/",
+        "The Project Vienna"
+      ],
+      [
+        "/club/",
+        "Club51"
+      ],
+      [
+        "/estate/",
+        "Estate"
+      ],
+      [
+        "/map/",
+        "Site map"
+      ]
+    ]
   }
 }
