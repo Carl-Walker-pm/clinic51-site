@@ -1,0 +1,170 @@
+/* Gamut: Montessori Development Access Point.
+   Calm, flat, low-saturation colours. System fonts only. No outside requests.
+   Motion stays off by default. */
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  background: #E6E2DA;
+  color: #2F2C28;
+  border-top-color: #5E6E62;
+}
+
+a {
+  color: #3F5C54;
+}
+
+a:focus-visible,
+.skip:focus,
+.skip:focus-visible,
+button:focus-visible {
+  outline: 3px solid #2F2C28;
+  outline-offset: 3px;
+}
+
+.skip {
+  background: #3F5C54;
+  color: #F3F0EA;
+}
+
+header.site {
+  background: #DDD8CF;
+  border-bottom: 1px solid #C4BFB5;
+}
+
+.brand,
+nav a {
+  color: #2F2C28;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: #3F5C54;
+}
+
+h1, h2, h3 {
+  color: #2F2C28;
+}
+
+section {
+  border-bottom-color: #C4BFB5;
+}
+
+.hero h1 {
+  width: fit-content;
+  max-width: 100%;
+  border-bottom-color: #5E6E62;
+}
+
+.hero-art {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+  height: auto;
+  margin: 1.75rem auto 0;
+}
+
+.disclaimer {
+  margin: 0;
+}
+
+.disclaimer .notice {
+  margin: 0;
+  padding: 1.1rem 1.2rem;
+  border: 2px solid #5E6E62;
+  border-radius: 12px;
+  max-width: 44rem;
+  background: #F3F0EA;
+}
+
+.disclaimer .notice p {
+  margin: 0;
+  font-weight: 600;
+}
+
+#who p,
+#screens p,
+#mcp p,
+#path p,
+#related p {
+  margin: 0 0 1rem;
+  max-width: 40rem;
+}
+
+#who p:last-child,
+#screens p:last-child,
+#mcp p:last-child,
+#path p:last-child,
+#related p:last-child {
+  margin-bottom: 0;
+}
+
+.screens-list {
+  margin: 0;
+  padding-left: 1.35rem;
+  max-width: 40rem;
+}
+
+.screens-list li {
+  margin: 0 0 0.5rem;
+}
+
+.screens-list li:last-child {
+  margin-bottom: 0;
+}
+
+.card {
+  background: #F3F0EA;
+  border: 1px solid #C4BFB5;
+}
+
+.card svg {
+  display: block;
+  margin-bottom: 0.7rem;
+}
+
+.proto-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.25rem;
+  padding: 0.7rem 1.2rem;
+  margin-top: 1.25rem;
+  background: #3F5C54;
+  color: #F3F0EA;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.proto-link:hover,
+.proto-link:focus-visible {
+  color: #F3F0EA;
+  text-decoration: underline;
+}
+
+footer {
+  color: #5C5852;
+}
+
+.note {
+  color: #5C5852;
+}
+
+footer .site-pages a {
+  color: #3F5C54;
+}
+
+/* Motion stays off, including when the user asks for less motion. */
+*,
+*::before,
+*::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+}

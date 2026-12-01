@@ -1,0 +1,267 @@
+/* Gamut prototype screens. Motion stays off by default. */
+
+.proto-note {
+  margin: 0;
+  padding: 0.75rem 0;
+  background: #DDD8CF;
+  border-bottom: 1px solid #C4BFB5;
+  font-weight: 600;
+}
+
+.proto-note p {
+  margin: 0;
+  max-width: 40rem;
+}
+
+.proto-shell {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 1.25rem 2rem;
+}
+
+.proto-toolbar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: 4.5rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #C4BFB5;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 3.25rem;
+  min-width: 3.25rem;
+  padding: 0.55rem 1rem;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+  cursor: pointer;
+  touch-action: manipulation;
+  color: #2F2C28;
+  background: #F3F0EA;
+  border: 2px solid #2F2C28;
+}
+
+.btn svg {
+  display: block;
+  flex: 0 0 auto;
+}
+
+.btn-back {
+  justify-self: start;
+  background: #3F5C54;
+  border-color: #3F5C54;
+  color: #F3F0EA;
+}
+
+.btn-back:hover,
+.btn-back:focus-visible {
+  color: #F3F0EA;
+}
+
+.btn-stop {
+  justify-self: end;
+  background: #F3F0EA;
+  color: #2F2C28;
+}
+
+.btn-action {
+  background: #3F5C54;
+  border-color: #3F5C54;
+  color: #F3F0EA;
+}
+
+.btn-action:hover,
+.btn-action:focus-visible {
+  color: #F3F0EA;
+}
+
+.btn[hidden] {
+  display: none;
+}
+
+.screen[hidden] {
+  display: none;
+}
+
+.screen-head {
+  min-height: 6.5rem;
+  padding: 1.25rem 0 0.5rem;
+}
+
+.screen-head h1 {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1.75rem;
+  margin: 0 0 0.5rem;
+  border: 0;
+  padding: 0;
+  max-width: none;
+}
+
+.screen-head h1:focus {
+  outline: none;
+}
+
+.instruction {
+  margin: 0;
+  font-size: 1.2rem;
+  max-width: 40rem;
+}
+
+.workspace {
+  min-height: 22rem;
+  padding: 0.5rem 0 1rem;
+}
+
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  min-height: 4.5rem;
+  padding: 0.5rem 0 1rem;
+  border-top: 1px solid #C4BFB5;
+}
+
+.status-msg {
+  margin: 0;
+  min-height: 1.6em;
+  font-weight: 600;
+  max-width: 40rem;
+}
+
+.choose-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.choose-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 6.5rem;
+  padding: 1.1rem 1.2rem;
+  text-align: left;
+  background: #F3F0EA;
+  border: 2px solid #2F2C28;
+  border-radius: 8px;
+  color: #2F2C28;
+  font: inherit;
+  font-weight: 700;
+  font-size: 1.15rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.choose-card svg {
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.choose-card .card-label {
+  display: block;
+}
+
+.parts,
+.targets {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.group-label {
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+}
+
+.piece,
+.target {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 100%;
+  min-height: 5.5rem;
+  padding: 0.75rem;
+  font: inherit;
+  font-weight: 700;
+  color: #2F2C28;
+  background: #F3F0EA;
+  border: 2px solid #2F2C28;
+  border-radius: 8px;
+  cursor: pointer;
+  touch-action: manipulation;
+  text-align: center;
+}
+
+.piece[aria-pressed="true"] {
+  outline: 3px solid #2F2C28;
+  outline-offset: 3px;
+}
+
+.piece.is-placed {
+  cursor: default;
+}
+
+.target {
+  cursor: pointer;
+  background: #E6E2DA;
+  min-height: 6.5rem;
+}
+
+.target.is-filled {
+  background: #F3F0EA;
+}
+
+.swatch,
+.shape-mark {
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.swatch {
+  border-radius: 4px;
+  border: 2px solid #2F2C28;
+}
+
+.swatch-slate { background: #6A7B8A; }
+.swatch-clay { background: #7A6B5A; }
+.swatch-sage { background: #5E6E62; }
+
+.piece-label,
+.target-label {
+  display: block;
+}
+
+@media (max-width: 389px) {
+  .proto-shell { padding-left: 1rem; padding-right: 1rem; }
+  .screen-head h1 { font-size: 1.55rem; }
+}
+
+@media (min-width: 700px) {
+  .choose-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .parts,
+  .targets {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .screen-head h1 { font-size: 2rem; }
+}
