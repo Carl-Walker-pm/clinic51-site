@@ -298,3 +298,18 @@
 .vienna-timeline picture, .vienna-timeline img { display: block; width: 100%; height: auto; }
 .vienna-emblem { margin: 0 0 0.85rem; padding: 0; }
 .vienna-emblem img { display: block; width: 96px; height: 96px; }
+
+.vienna-map-chart { max-width: 56rem; }
+.vienna-map-chart img { display: block; width: 100%; height: auto; background: #0B1328; }
+.vienna-map-chart figcaption { margin: 0.85rem 0 0; text-align: center; font-style: italic; }
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
