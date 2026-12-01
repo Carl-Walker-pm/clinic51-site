@@ -17,9 +17,11 @@
   <meta property="og:url" content="https://51.clinic/departments/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
+  <link rel="preload" as="image" type="image/webp" href="/img/headers/departments/header-phone-900x600.webp" media="(max-width: 640px)">
+  <link rel="preload" as="image" type="image/webp" href="/img/headers/departments/header-1600x560.webp" media="(min-width: 641px)">
   <link rel="preload" href="/fonts/cinzel-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/ebg-500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/style.css" as="style">
+<link rel="preload" href="/style.css" as="style">
   <link rel="stylesheet" href="/style.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="33c99818-1a44-4f79-a855-fce120f2e61d"></script>
 </head>
@@ -45,15 +47,38 @@
     </div>
   </header>
 
-  <main id="main" tabindex="-1">
-    <section class="hero hero-imperial" aria-labelledby="hero-h">
-      <div class="wrap">
-              <nav class="crumbs" aria-label="Breadcrumb">
+  <div class="context-header" role="region" aria-label="Page context">
+    <div class="wrap">
+      <nav class="ctx-crumbs" aria-label="Breadcrumb">
         <ol>
           <li><a href="/">Home</a></li>
           <li aria-current="page"><span>Departments</span></li>
         </ol>
       </nav>
+      <p class="ctx-part">Part of: <a href="/the-house/">The House</a></p>
+      <p class="ctx-hatnote"><i>This page names the five departments of Clinic 51 as parts of one concept. For the house as a whole, see <a href="/the-house/">The House</a>.</i></p>
+      <nav class="ctx-related" aria-label="Related pages">
+        <ul>
+          <li><a href="/the-house/">The House</a></li>
+          <li><a href="/departments/dental/">The Dental Department</a></li>
+          <li><a href="/booking/">Booking</a></li>
+          <li><a href="/map/">Site map</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+
+    <figure class="page-banner">
+    <picture>
+      <source media="(max-width: 640px)" srcset="/img/headers/departments/header-phone-900x600.webp" type="image/webp" width="900" height="600">
+      <img src="/img/headers/departments/header-1600x560.webp" width="1600" height="560" alt="Calm illustration of a quiet corridor with five closed navy doors and a plain floor runner." decoding="async" fetchpriority="high">
+    </picture>
+  </figure>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero-imperial" aria-labelledby="hero-h">
+      <div class="wrap">
         <img class="emblem" src="/ornaments/icons/departments.svg" width="104" height="104" alt="A line emblem of three small arches.">
         <h1 id="hero-h">The Five Departments of the House</h1>
         <p class="lead"><span class="sc">Departments</span> names the five rooms gathered under the roof of the <a href="/the-house/">house</a>. They are set out here as parts of one concept, to be read together, not as a list of visits that can be arranged from this site. The writing is a portrait of the idea. Particulars of practice are not yet offered.</p>
@@ -126,7 +151,13 @@
 
   <footer>
     <div class="wrap">
-      <p>Clinic 51 · Spokane, Washington</p>
+      <figure class="page-footer-art">
+        <picture>
+          <source media="(max-width: 640px)" srcset="/img/footers/departments/footer-phone-900x300.webp" type="image/webp" width="900" height="300">
+          <img src="/img/footers/departments/footer-1600x320.webp" width="1600" height="320" alt="Calm illustration of a quiet dark corridor with five closed wooden doors." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+<p>Clinic 51 · Spokane, Washington</p>
       <p>This site uses Umami to count visits. It sets no cookies and does not record personal or health information.</p>
       <p class="note">This site was made with AI.</p>
       <nav aria-label="Site pages">
@@ -147,9 +178,9 @@
         </ul>
       </nav>
       <p class="imp-footer-marks" aria-hidden="true">
-        <img class="imp-monogram" src="/ornaments/monogram-51.svg" width="52" height="52" alt="">
-        <img class="imp-seal" src="/ornaments/seal.svg" width="72" height="72" alt="">
-        <img class="imp-mark" src="/ornaments/mark-one-percent.svg" width="28" height="42" alt="">
+        <img class="imp-monogram" src="/ornaments/monogram-51.svg" width="52" height="52" alt="" loading="lazy">
+        <img class="imp-seal" src="/ornaments/seal.svg" width="72" height="72" alt="" loading="lazy">
+        <img class="imp-mark" src="/ornaments/mark-one-percent.svg" width="28" height="42" alt="" loading="lazy">
       </p>
     </div>
   </footer>

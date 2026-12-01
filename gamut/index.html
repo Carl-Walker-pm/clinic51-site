@@ -23,8 +23,10 @@
   <meta property="og:locale" content="en_US">
   <link rel="preload" href="/fonts/cinzel-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/ebg-500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/style.css" as="style">
+<link rel="preload" as="image" type="image/webp" href="img/concept-image-v2.webp">
+<link rel="preload" href="/style.css" as="style">
   <link rel="stylesheet" href="/style.css">
+  <link rel="preload" href="gamut.css" as="style">
   <link rel="stylesheet" href="gamut.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="33c99818-1a44-4f79-a855-fce120f2e61d"></script>
 </head>
@@ -50,15 +52,31 @@
     </div>
   </header>
 
-  <main id="main" tabindex="-1">
-    <section class="disclaimer" aria-label="Important note">
-      <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb">
+  <div class="context-header" role="region" aria-label="Page context">
+    <div class="wrap">
+      <nav class="ctx-crumbs" aria-label="Breadcrumb">
         <ol>
           <li><a href="/">Home</a></li>
           <li aria-current="page"><span>Gamut</span></li>
         </ol>
       </nav>
+      <p class="ctx-part">Part of: <a href="/the-house/">The House</a></p>
+      <p class="ctx-hatnote"><i>This page describes a concept for self-paced learning, with a simple 3-screen prototype you can try in the browser. It is not part of the clinic's services. For neighbouring leaves, see <a href="/art/">Art</a> and <a href="/fragrance/">Fragrance</a>.</i></p>
+      <nav class="ctx-related" aria-label="Related pages">
+        <ul>
+          <li><a href="/gamut/prototype/">The Gamut prototype</a></li>
+          <li><a href="/art/">Art</a></li>
+          <li><a href="/fragrance/">Fragrance</a></li>
+          <li><a href="/map/">Site map</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+
+  <main id="main" tabindex="-1">
+    <section class="disclaimer" aria-label="Important note">
+      <div class="wrap">
         <div class="notice">
           <p>A learning and support concept. Not medical treatment or therapy. Not part of the clinic's services.</p>
         </div>
@@ -73,7 +91,7 @@
         <figure class="hero-art">
           <picture>
             <source type="image/webp" srcset="img/concept-image-v2.webp">
-            <img src="img/concept-image-v2.png" width="1280" height="760" loading="lazy" alt="Two people, an adult and a teen, each using a tablet. Above them are three screens labeled Choose, Do and Rest, each with Back and Stop buttons.">
+            <img src="img/concept-image-v2.png" width="1280" height="760" alt="Two people, an adult and a teen, each using a tablet. Above them are three screens labeled Choose, Do and Rest, each with Back and Stop buttons.">
           </picture>
           <figcaption>Illustration: AI-generated</figcaption>
         </figure>
@@ -133,7 +151,13 @@
 
   <footer>
     <div class="wrap">
-      <p>Clinic 51 · Spokane, Washington</p>
+      <figure class="page-footer-art">
+        <picture>
+          <source media="(max-width: 640px)" srcset="/img/footers/gamut/footer-phone-900x300.webp" type="image/webp" width="900" height="300">
+          <img src="/img/footers/gamut/footer-1600x320.webp" width="1600" height="320" alt="Calm still life of a wooden disc, a small trowel, two short wooden bars, and a ceramic bowl on a dark table." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+<p>Clinic 51 · Spokane, Washington</p>
       <p>This site uses Umami to count visits. It sets no cookies and does not record personal or health information.</p>
       <p class="note">This site was made with AI.</p>
       <nav aria-label="Site pages">

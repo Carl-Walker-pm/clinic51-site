@@ -17,9 +17,11 @@
   <meta property="og:url" content="https://51.clinic/gamut/prototype/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
+  <link rel="preload" as="image" type="image/webp" href="/img/headers/gamut-prototype/header-phone-900x600.webp" media="(max-width: 640px)">
+  <link rel="preload" as="image" type="image/webp" href="/img/headers/gamut-prototype/header-1600x560.webp" media="(min-width: 641px)">
   <link rel="preload" href="/fonts/cinzel-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/ebg-500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/style.css" as="style">
+<link rel="preload" href="/style.css" as="style">
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/gamut/gamut.css">
   <link rel="stylesheet" href="prototype.css">
@@ -48,18 +50,39 @@
     </div>
   </header>
 
-  </div>
-
-  <main id="main" tabindex="-1">
-  <div class="proto-note">
+  <div class="context-header" role="region" aria-label="Page context">
     <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb">
+      <nav class="ctx-crumbs" aria-label="Breadcrumb">
         <ol>
           <li><a href="/">Home</a></li>
           <li><a href="/gamut/">Gamut</a></li>
           <li aria-current="page"><span>Prototype</span></li>
         </ol>
       </nav>
+      <p class="ctx-part">Part of: <a href="/gamut/">Gamut</a></p>
+      <p class="ctx-hatnote"><i>This page is a learning concept prototype, and it is not part of the clinic's services. For the description of the idea, see <a href="/gamut/">Montessori Development Access Point</a>.</i></p>
+      <nav class="ctx-related" aria-label="Related pages">
+        <ul>
+          <li><a href="/gamut/">Gamut</a></li>
+          <li><a href="/art/">Art</a></li>
+          <li><a href="/fragrance/">Fragrance</a></li>
+          <li><a href="/map/">Site map</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+
+  <figure class="page-banner">
+    <picture>
+      <source media="(max-width: 640px)" srcset="/img/headers/gamut-prototype/header-phone-900x600.webp" type="image/webp" width="900" height="600">
+      <img src="/img/headers/gamut-prototype/header-1600x560.webp" width="1600" height="560" alt="Calm still life of a wooden disc, a small trowel, two short wooden bars, and a ceramic bowl on a table." decoding="async" fetchpriority="high">
+    </picture>
+  </figure>
+
+  <main id="main" tabindex="-1">
+  <div class="proto-note">
+    <div class="wrap">
       <p>A learning concept prototype. Not medical treatment or therapy. Not part of the clinic's services.</p>
     </div>
     <div class="proto-shell">
@@ -163,7 +186,13 @@
 
   <footer>
     <div class="wrap">
-      <p>Clinic 51 · Spokane, Washington</p>
+      <figure class="page-footer-art">
+        <picture>
+          <source media="(max-width: 640px)" srcset="/img/footers/gamut-prototype/footer-phone-900x300.webp" type="image/webp" width="900" height="300">
+          <img src="/img/footers/gamut-prototype/footer-1600x320.webp" width="1600" height="320" alt="Calm still life of a ceramic bowl, two short wooden cylinders, a small trowel, and a wooden disc on a dark table." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+<p>Clinic 51 · Spokane, Washington</p>
       <p>This site uses Umami to count visits. It sets no cookies and does not record personal or health information.</p>
       <p class="note">This site was made with AI.</p>
       <nav aria-label="Site pages">

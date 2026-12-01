@@ -17,10 +17,13 @@
   <meta property="og:url" content="https://51.clinic/hico/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
+  <link rel="preload" as="image" type="image/webp" href="/img/headers/hico/header-phone-900x600.webp" media="(max-width: 640px)">
+  <link rel="preload" as="image" type="image/webp" href="/img/headers/hico/header-1600x560.webp" media="(min-width: 641px)">
   <link rel="preload" href="/fonts/cinzel-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/ebg-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/style.css" as="style">
   <link rel="stylesheet" href="/style.css">
+  <link rel="preload" href="hico.css" as="style">
   <link rel="stylesheet" href="hico.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="33c99818-1a44-4f79-a855-fce120f2e61d"></script>
 </head>
@@ -46,16 +49,37 @@
     </div>
   </header>
 
-  <main id="main" tabindex="-1">
+  <div class="context-header" role="region" aria-label="Page context">
     <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb">
+      <nav class="ctx-crumbs" aria-label="Breadcrumb">
         <ol>
           <li><a href="/">Home</a></li>
           <li aria-current="page"><span>Hico Motoclub</span></li>
         </ol>
       </nav>
+      <p class="ctx-part">Part of: <a href="/map/">The folio of Clinic 51</a></p>
+      <p class="ctx-hatnote"><i>This page is a work of fiction: Hico Motoclub, an invented riders' club, not part of the clinic's services. For a neighbouring hall, see <a href="/club/">Club51</a>.</i></p>
+      <nav class="ctx-related" aria-label="Related pages">
+        <ul>
+          <li><a href="/club/">Club51</a></li>
+          <li><a href="/map/">Site map</a></li>
+          <li><a href="/the-house/">The House</a></li>
+          <li><a href="/">Home</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="fiction-banner" role="note">
+  </div>
+
+
+    <figure class="page-banner">
+    <picture>
+      <source media="(max-width: 640px)" srcset="/img/headers/hico/header-phone-900x600.webp" type="image/webp" width="900" height="600">
+      <img src="/img/headers/hico/header-1600x560.webp" width="1600" height="560" alt="Fiction. Illustration of an unbranded motorcycle on a night road, a distant disc in the sky, and a low hall on the horizon." decoding="async" fetchpriority="high">
+    </picture>
+  </figure>
+
+  <main id="main" tabindex="-1">
+<div class="fiction-banner" role="note">
       <div class="wrap">
         <p class="fiction-label">Fiction. Illustration: AI-generated</p>
         <p class="fiction-note">This is a fiction project. It is not part of the clinic's services.</p>
@@ -77,7 +101,10 @@
     <article class="guide">
       <div class="wrap">
         <figure class="cover">
-          <img src="img/hall-cover.jpg" width="1600" height="900" alt="A vast industrial hall with a large glowing blue-white ring machine at the centre and figures on a walkway. Fictional illustration.">
+          <picture>
+            <source type="image/webp" srcset="img/hall-cover-800.webp 800w, img/hall-cover.webp 1024w" sizes="(max-width: 700px) 92vw, 40rem">
+            <img src="img/hall-cover.jpg" width="1600" height="900" alt="A vast industrial hall with a large glowing blue-white ring machine at the centre and figures on a walkway. Fictional illustration." loading="lazy">
+          </picture>
           <figcaption>Fiction. Illustration: AI-generated</figcaption>
         </figure>
       </div>
@@ -98,7 +125,10 @@
           <h2 id="character-h">Kirill Eugenios</h2>
           <div class="character-grid">
             <figure class="hero-fig">
-              <img src="img/hero-kirill.jpg" width="750" height="1000" loading="lazy" alt="A man in a dark technical suit with cyan energy lines, standing beside a floating ring-shaped hologram. Fictional illustration of the character Kirill Eugenios.">
+              <picture>
+                <source type="image/webp" srcset="img/hero-kirill.webp">
+                <img src="img/hero-kirill.jpg" width="750" height="1000" loading="lazy" alt="A man in a dark technical suit with cyan energy lines, standing beside a floating ring-shaped hologram. Fictional illustration of the character Kirill Eugenios.">
+              </picture>
               <figcaption>Fiction. Illustration: AI-generated</figcaption>
             </figure>
             <div class="character-copy">
@@ -171,7 +201,13 @@
 
   <footer>
     <div class="wrap">
-      <p>Fiction. Illustration: AI-generated</p>
+      <figure class="page-footer-art">
+        <picture>
+          <source media="(max-width: 640px)" srcset="/img/footers/hico/footer-phone-900x300.webp" type="image/webp" width="900" height="300">
+          <img src="/img/footers/hico/footer-1600x320.webp" width="1600" height="320" alt="Fiction. Illustration of an unbranded motorcycle beside a night road, a distant disc in the sky, and a low hall on the horizon." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+<p>Fiction. Illustration: AI-generated</p>
       <p>Clinic 51 · Spokane, Washington</p>
       <p>This site uses Umami to count visits. It sets no cookies and does not record personal or health information.</p>
       <p class="note">This site was made with AI.</p>
@@ -194,9 +230,9 @@
       
       </nav>
       <p class="imp-footer-marks" aria-hidden="true">
-        <img class="imp-monogram" src="/ornaments/monogram-51.svg" width="52" height="52" alt="">
-        <img class="imp-seal" src="/ornaments/seal.svg" width="72" height="72" alt="">
-        <img class="imp-mark" src="/ornaments/mark-one-percent.svg" width="28" height="42" alt="">
+        <img class="imp-monogram" src="/ornaments/monogram-51.svg" width="52" height="52" alt="" loading="lazy">
+        <img class="imp-seal" src="/ornaments/seal.svg" width="72" height="72" alt="" loading="lazy">
+        <img class="imp-mark" src="/ornaments/mark-one-percent.svg" width="28" height="42" alt="" loading="lazy">
       </p>
     </div>
   </footer>

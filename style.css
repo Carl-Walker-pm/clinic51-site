@@ -740,8 +740,9 @@ figure.hero-fig img {
 figure.hero-art img,
 .hero-art img,
 .hero-art svg {
-  aspect-ratio: auto;
   object-fit: contain;
+  width: 100%;
+  height: auto;
   background: transparent;
   max-width: 40rem;
   margin: 0 auto;
@@ -1281,3 +1282,256 @@ body.imp-calm .crumbs [aria-current="page"] span { color: var(--imp-navy); }
 }
 
 /* 9-up rooms grid uses the standard 6-col / span-2 rule (three a row). */
+
+/* —— Page context header (Wikipedia-style; generated from context-header-map.json) —— */
+.context-header {
+  border-bottom: 1px solid var(--imp-gold, #B8912F);
+  background: var(--imp-navy-deep, #0B1328);
+  color: var(--imp-parchment, #E9DDBF);
+  padding: 0.8rem 0 0.95rem;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.context-header .wrap {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding-left: clamp(1.25rem, 4vw, 2.5rem);
+  padding-right: clamp(1.25rem, 4vw, 2.5rem);
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.ctx-crumbs,
+.ctx-part,
+.ctx-related {
+  font-family: Cinzel, Georgia, "Times New Roman", serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-variant: normal;
+}
+
+.ctx-crumbs ol,
+.ctx-related ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+}
+
+.ctx-crumbs li { color: var(--imp-parchment, #E9DDBF); }
+
+.ctx-crumbs li:not(:last-child)::after {
+  content: "/";
+  margin: 0 0.45rem;
+  color: var(--imp-gold, #B8912F);
+}
+
+.ctx-crumbs [aria-current="page"] span { color: var(--imp-ivory, #F4ECD8); }
+
+.ctx-part {
+  margin: 0.4rem 0 0;
+  color: var(--imp-gold-light, #D4AF55);
+}
+
+.ctx-hatnote {
+  margin: 0.4rem 0 0;
+  max-width: 68ch;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  letter-spacing: 0;
+  text-transform: none;
+  /* Georgia from first paint: avoids italic webfont wrap that shoved main (CLS). */
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--imp-parchment, #E9DDBF);
+}
+
+.ctx-hatnote i { font-style: italic; font-weight: 400; }
+
+.ctx-related { margin: 0.4rem 0 0; min-height: 1.45em; }
+.ctx-crumbs,
+.ctx-part { min-height: 1.2em; }
+
+.ctx-related li:not(:last-child)::after {
+  content: "·";
+  margin: 0 0.65rem;
+  color: var(--imp-gold, #B8912F);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.context-header a {
+  color: var(--imp-gold-light, #D4AF55);
+  text-decoration: underline;
+  text-decoration-color: var(--imp-gold, #B8912F);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+}
+
+.context-header a:visited {
+  color: var(--imp-parchment, #E9DDBF);
+  text-decoration-color: var(--imp-gold-ink, #7A5C12);
+}
+
+.context-header a:hover,
+.context-header a:focus-visible {
+  color: var(--imp-ivory, #F4ECD8);
+  text-decoration-color: var(--imp-gold-light, #D4AF55);
+}
+
+.context-header a:focus-visible {
+  outline: 2px solid var(--imp-gold-light, #D4AF55);
+  outline-offset: 3px;
+}
+
+/* Calm pages: a plain, simpler bar on ivory. */
+body.imp-calm .context-header {
+  background: var(--imp-ivory, #F4ECD8);
+  border-bottom: 1px solid var(--imp-navy, #14213D);
+  color: var(--imp-ink, #2B2118);
+}
+
+body.imp-calm .ctx-crumbs li,
+body.imp-calm .ctx-hatnote,
+body.imp-calm .ctx-hatnote i {
+  color: var(--imp-ink, #2B2118);
+}
+
+body.imp-calm .ctx-crumbs li:not(:last-child)::after,
+body.imp-calm .ctx-related li:not(:last-child)::after {
+  color: var(--imp-gold-ink, #7A5C12);
+}
+
+body.imp-calm .ctx-crumbs [aria-current="page"] span,
+body.imp-calm .ctx-part {
+  color: var(--imp-navy, #14213D);
+}
+
+body.imp-calm .context-header a {
+  color: var(--imp-oxblood, #6B1E2A);
+  text-decoration-color: var(--imp-gold-ink, #7A5C12);
+}
+
+body.imp-calm .context-header a:visited {
+  color: var(--imp-navy, #14213D);
+  text-decoration-color: var(--imp-navy, #14213D);
+}
+
+body.imp-calm .context-header a:hover,
+body.imp-calm .context-header a:focus-visible {
+  color: var(--imp-navy, #14213D);
+  text-decoration-color: var(--imp-navy, #14213D);
+}
+
+body.imp-calm .context-header a:focus-visible {
+  outline-color: var(--imp-navy, #14213D);
+}
+
+/* Phone: compact, wrapping, no sideways scroll. */
+@media (max-width: 699px) {
+  .context-header {
+    padding: 0.6rem 0 0.75rem;
+    font-size: 0.92rem;
+  }
+  .ctx-crumbs,
+  .ctx-part,
+  .ctx-related {
+    font-size: 0.66rem;
+    letter-spacing: 0.06em;
+  }
+  .ctx-hatnote {
+    font-size: 0.95rem;
+    margin-top: 0.35rem;
+  }
+  .ctx-part,
+  .ctx-related { margin-top: 0.3rem; }
+  .ctx-crumbs li:not(:last-child)::after { margin: 0 0.35rem; }
+  .ctx-related li:not(:last-child)::after { margin: 0 0.45rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .context-header * { transition: none !important; }
+}
+
+/* —— Page header banners (Kojima) and footer placeholders —— */
+.page-banner {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  background: var(--imp-navy-deep, #0B1328);
+  border-bottom: 1px solid var(--imp-gold, #B8912F);
+}
+body.imp-calm .page-banner {
+  background: var(--imp-ivory, #F4ECD8);
+  border-bottom: 1px solid var(--imp-navy, #14213D);
+}
+.page-banner picture,
+.page-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+.page-banner img {
+  aspect-ratio: 1600 / 560;
+  object-fit: cover;
+  object-position: center;
+  background: inherit;
+}
+@media (max-width: 640px) {
+  .page-banner img { aspect-ratio: 900 / 600; }
+}
+.page-banner-contain img {
+  object-fit: contain;
+  background: var(--imp-ivory, #F4ECD8);
+}
+.page-banner-shelf img { object-position: center 72%; }
+
+.page-footer-art {
+  margin: 0 0 1.1rem;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  background: var(--imp-navy-deep, #0B1328);
+}
+.page-footer-art picture,
+.page-footer-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+.page-footer-art img {
+  aspect-ratio: 1600 / 320;
+  object-fit: cover;
+  object-position: center;
+}
+@media (max-width: 640px) {
+  .page-footer-art img { aspect-ratio: 900 / 300; }
+}
+
+figure.hero-art {
+  aspect-ratio: auto;
+}
+figure.hero-art picture,
+figure.hero-art > img {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+  margin: 0 auto;
+}
+figure.hero-art img {
+  aspect-ratio: 1280 / 760;
+}

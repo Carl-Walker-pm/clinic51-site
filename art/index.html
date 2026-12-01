@@ -17,9 +17,11 @@
   <meta property="og:url" content="https://51.clinic/art/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
+  <link rel="preload" as="image" type="image/webp" href="/img/headers/art/header-phone-900x600.webp" media="(max-width: 640px)">
+  <link rel="preload" as="image" type="image/webp" href="/img/headers/art/header-1600x560.webp" media="(min-width: 641px)">
   <link rel="preload" href="/fonts/cinzel-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/ebg-500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/style.css" as="style">
+<link rel="preload" href="/style.css" as="style">
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="art.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="33c99818-1a44-4f79-a855-fce120f2e61d"></script>
@@ -46,15 +48,38 @@
     </div>
   </header>
 
-  <main id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="hero-h">
-      <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb">
+  <div class="context-header" role="region" aria-label="Page context">
+    <div class="wrap">
+      <nav class="ctx-crumbs" aria-label="Breadcrumb">
         <ol>
           <li><a href="/">Home</a></li>
           <li aria-current="page"><span>Art</span></li>
         </ol>
       </nav>
+      <p class="ctx-part">Part of: <a href="/the-house/">The House</a></p>
+      <p class="ctx-hatnote"><i>This page holds general notes on drawing, painting, clay, and collage. For neighbouring leaves, see <a href="/fragrance/">Fragrance</a> and <a href="/gamut/">Gamut</a>.</i></p>
+      <nav class="ctx-related" aria-label="Related pages">
+        <ul>
+          <li><a href="/fragrance/">Fragrance</a></li>
+          <li><a href="/gamut/">Gamut</a></li>
+          <li><a href="/the-house/">The House</a></li>
+          <li><a href="/map/">Site map</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+
+    <figure class="page-banner page-banner-contain">
+    <picture>
+      <source media="(max-width: 640px)" srcset="/img/headers/art/header-phone-900x600.webp" type="image/webp" width="900" height="600">
+      <img src="/img/headers/art/header-1600x560.webp" width="1600" height="560" alt="Calm still life of an empty wooden easel, a dish of watercolour cakes, two brushes, and a folded linen cloth." decoding="async" fetchpriority="high">
+    </picture>
+  </figure>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="wrap">
         <h1 id="hero-h">The Art Therapy Portal</h1>
         <p class="lead">This page holds general notes on drawing, painting, clay, collage, and other creative activities. It belongs to the wider concept of the <a href="/the-house/">house</a> as a page for reading, not as a studio that can be booked. The subject is creativity, expression, and experience. Details will be added over time, and nothing on this page is offered as a service.</p>
         <p class="status">Details coming soon.</p>
@@ -162,7 +187,13 @@
 
   <footer>
     <div class="wrap">
-      <p>Clinic 51 · Spokane, Washington</p>
+      <figure class="page-footer-art">
+        <picture>
+          <source media="(max-width: 640px)" srcset="/img/footers/art/footer-phone-900x300.webp" type="image/webp" width="900" height="300">
+          <img src="/img/footers/art/footer-1600x320.webp" width="1600" height="320" alt="Calm still life of a wooden easel, a dish of watercolour cakes, two brushes, and a folded linen cloth." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+<p>Clinic 51 · Spokane, Washington</p>
       <p>This site uses Umami to count visits. It sets no cookies and does not record personal or health information.</p>
       <p class="note">This site was made with AI.</p>
       <nav aria-label="Site pages">
