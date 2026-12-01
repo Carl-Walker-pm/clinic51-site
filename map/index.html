@@ -36,9 +36,11 @@
         </svg>
         <span>CLINIC 51</span>
       </a>
-      <nav aria-label="Site">
+            <nav aria-label="Site">
         <ul>
           <li><a href="/">Home</a></li>
+          <li><a href="/departments/">Departments</a></li>
+          <li><a href="/booking/">Booking</a></li>
         </ul>
       </nav>
     </div>
@@ -47,43 +49,17 @@
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-h">
       <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li aria-current="page"><span>Site Map</span></li>
+        </ol>
+      </nav>
         <h1 id="hero-h">Site Map</h1>
         <p class="dossier-label">Catalogue of pages</p>
-        <p class="lead"><span class="sc">This map</span> is a register of every page upon this site, gathered by section, so that the house may be taken in at a glance. It is a catalogue, not a tour, and it promises no more than a clear way through the rooms already written. Some leaves are short; some are still waiting for their fuller text. The list is offered to patrons who wish to see the concept as a whole, and to find a particular door without hurry.</p>
+        <p class="lead"><span class="sc">This map</span> is a register of every page upon this site, gathered by section, so that the <a href="/the-house/">house</a> may be taken in at a glance. It is a catalogue, not a tour, and it promises no more than a clear way through the rooms already written. Some leaves are short; some are still waiting for their fuller text. The list is offered to patrons who wish to see the concept as a whole, and to find a particular door without hurry.</p>
 
-        <svg class="hero-art" viewBox="-12 0 584 258" width="584" height="258" role="img" aria-label="A simple drawing of a signpost and a path with small page markers.">
-          <circle cx="48" cy="40" r="20" fill="#B8912F"></circle>
-          <rect x="45" y="8" width="6" height="10" rx="3" fill="#B8912F"></rect>
-          <rect x="45" y="62" width="6" height="10" rx="3" fill="#B8912F"></rect>
-          <rect x="16" y="37" width="10" height="6" rx="3" fill="#B8912F"></rect>
-          <rect x="70" y="37" width="10" height="6" rx="3" fill="#B8912F"></rect>
-
-          <rect x="0" y="210" width="560" height="40" fill="#14213D"></rect>
-          <path d="M0 210h560v8H0z" fill="#14213D"></path>
-
-          <!-- path -->
-          <path d="M40 210 C 160 170, 260 190, 520 150" fill="none" stroke="#14213D" stroke-width="18" stroke-linecap="round"></path>
-          <path d="M40 210 C 160 170, 260 190, 520 150" fill="none" stroke="#B8912F" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 14"></path>
-
-          <!-- signpost -->
-          <rect x="148" y="70" width="10" height="140" fill="#F4ECD8"></rect>
-          <rect x="158" y="80" width="90" height="28" fill="#B8912F"></rect>
-          <polygon points="248,80 268,94 248,108" fill="#B8912F"></polygon>
-          <rect x="70" y="118" width="78" height="28" fill="#B8912F"></rect>
-          <polygon points="70,118 50,132 70,146" fill="#B8912F"></polygon>
-          <rect x="158" y="150" width="70" height="28" fill="#B8912F"></rect>
-          <polygon points="228,150 248,164 228,178" fill="#B8912F"></polygon>
-
-          <!-- page markers along the path -->
-          <circle cx="200" cy="176" r="10" fill="#F4ECD8"></circle>
-          <circle cx="200" cy="176" r="5" fill="#B8912F"></circle>
-          <circle cx="320" cy="178" r="10" fill="#F4ECD8"></circle>
-          <circle cx="320" cy="178" r="5" fill="#B8912F"></circle>
-          <circle cx="420" cy="164" r="10" fill="#F4ECD8"></circle>
-          <circle cx="420" cy="164" r="5" fill="#B8912F"></circle>
-          <circle cx="500" cy="152" r="10" fill="#F4ECD8"></circle>
-          <circle cx="500" cy="152" r="5" fill="#B8912F"></circle>
-        </svg>
+        <img class="hero-art" src="/ornaments/plates/map.svg" width="480" height="220" alt="An engraved line drawing of a compass rose and a path with small markers, set in a double frame.">
       </div>
     </section>
 
@@ -94,6 +70,38 @@
           <li>
             <a href="/">Home</a>
             <span class="desc">Clinic 51, a clinic in Spokane, Washington.</span>
+          </li>
+          <li>
+            <a href="/the-house/">The House</a>
+            <span class="desc">The house of Clinic 51, conceived as several departments under one roof.</span>
+          </li>
+          <li>
+            <a href="/departments/">Departments</a>
+            <span class="desc">The five departments of the house.</span>
+          </li>
+          <li>
+            <a href="/departments/dental/">Dental</a>
+            <span class="desc">The Dental Department.</span>
+          </li>
+          <li>
+            <a href="/departments/family-care/">Family Care</a>
+            <span class="desc">The Family Care Department.</span>
+          </li>
+          <li>
+            <a href="/departments/ophthalmology/">Ophthalmology</a>
+            <span class="desc">The Ophthalmology Department.</span>
+          </li>
+          <li>
+            <a href="/departments/psychotherapy/">Psychotherapy</a>
+            <span class="desc">The Psychotherapy Department.</span>
+          </li>
+          <li>
+            <a href="/departments/speech-therapy/">Speech Therapy</a>
+            <span class="desc">The Speech Therapy Department.</span>
+          </li>
+          <li>
+            <a href="/booking/">Booking</a>
+            <span class="desc">Booking has not yet opened.</span>
           </li>
           <li>
             <a href="/pets/">Pets</a>
@@ -210,6 +218,18 @@
         </ul>
       </div>
     </section>
+      <section class="see-also" aria-labelledby="see-also-h">
+      <div class="wrap">
+        <h2 id="see-also-h">See also</h2>
+        <ul>
+          <li><a href="/the-house/">The house</a></li>
+          <li><a href="/departments/">The five departments</a></li>
+          <li><a href="/booking/">Booking</a></li>
+          <li><a href="/club/">Club51</a></li>
+          <li><a href="/">Clinic 51 home</a></li>
+        </ul>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -218,8 +238,11 @@
       <p>This site uses Umami to count visits. It sets no cookies and does not record personal or health information.</p>
       <p class="note">This site was made with AI.</p>
       <nav aria-label="Site pages">
-        <ul class="site-pages">
+                <ul class="site-pages">
           <li><a href="/">Home</a></li>
+          <li><a href="/the-house/">The House</a></li>
+          <li><a href="/departments/">Departments</a></li>
+          <li><a href="/booking/">Booking</a></li>
           <li><a href="/pets/">Pets</a></li>
           <li><a href="/estate/">Estate</a></li>
           <li><a href="/fragrance/">Fragrance</a></li>
@@ -231,12 +254,12 @@
           <li><a href="/map/" aria-current="page">Site Map</a></li>
         </ul>
       
+      </nav>
       <p class="imp-footer-marks" aria-hidden="true">
         <img class="imp-monogram" src="/ornaments/monogram-51.svg" width="52" height="52" alt="">
         <img class="imp-seal" src="/ornaments/seal.svg" width="72" height="72" alt="">
         <img class="imp-mark" src="/ornaments/mark-one-percent.svg" width="28" height="42" alt="">
       </p>
-</nav>
     </div>
   </footer>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c13f20d6-bdd0-4fa6-90cb-39bbf5c5a12a"></script>

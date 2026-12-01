@@ -1,6 +1,4 @@
-/* Clinic 51 Pets page. System fonts only. No outside requests. */
-/* Keeps the site header, footer, and purple/gold identity.
-   Main content uses warmer, rounder, child-friendly shapes and type. */
+/* Clinic 51 Pets page. Imperial line and navy panels, same as the rest of the house. */
 
 main {
   font-size: 1.1875rem;
@@ -21,8 +19,8 @@ main {
 .disclaimer {
   margin: 1.25rem 0 0;
   padding: 1rem 1.15rem;
-  border: 2px solid #B8912F;
-  border-radius: 20px;
+  border: 1px solid #B8912F;
+  border-radius: 2px;
   max-width: 42rem;
 }
 
@@ -31,12 +29,15 @@ main {
   font-weight: 600;
 }
 
+img.hero-art,
 .hero-art {
   display: block;
   width: 100%;
-  max-width: 28rem;
+  max-width: 36rem;
   height: auto;
   margin: 1.75rem auto 0;
+  background: transparent;
+  border: none;
 }
 
 #about p,
@@ -45,15 +46,11 @@ main {
   max-width: 46rem;
 }
 
-#about p {
-  margin-bottom: 0;
-}
-
 .kind-list,
 .cards {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1rem;
+  gap: 1.25rem;
   list-style: none;
   padding: 0;
   margin: 0;
@@ -61,11 +58,11 @@ main {
 
 .kind-list li,
 .card {
-  background: #FFF6EA;
-  color: #0B1328;
-  border: 2px solid #B8912F;
-  border-radius: 24px;
-  padding: 1.35rem 1.25rem;
+  background: #14213D;
+  color: #F4ECD8;
+  border: 1px solid #B8912F;
+  border-radius: 2px;
+  padding: 1.5rem 1.4rem 1.4rem;
   overflow-wrap: break-word;
 }
 
@@ -75,16 +72,22 @@ main {
   gap: 0.9rem;
 }
 
-.kind-list svg,
-.card svg {
-  display: block;
-  flex: 0 0 auto;
+.kind-list .emblem,
+.kind-list img.emblem {
+  width: 3rem;
+  height: 3rem;
   margin: 0;
+  flex: 0 0 auto;
+}
+
+.card .emblem,
+.card img.emblem {
+  margin-bottom: 0.85rem;
 }
 
 .kind-list h3,
 .card h3 {
-  color: #14213D;
+  color: #D4AF55;
   margin: 0 0 0.3rem;
   font-size: 1.35rem;
 }
@@ -92,27 +95,26 @@ main {
 .kind-list p,
 .card p {
   margin: 0;
-  color: #0B1328;
-}
-
-.card svg {
-  margin-bottom: 0.85rem;
+  color: #F4ECD8;
+  max-width: none;
 }
 
 .soon {
-  background: #B8912F;
-  color: #0B1328;
-  border-radius: 24px;
+  background: #14213D;
+  color: #F4ECD8;
+  border: 1px solid #B8912F;
+  border-radius: 2px;
   padding: 1.75rem 1.5rem;
 }
 
 .soon h2 {
-  color: #0B1328;
+  color: #D4AF55;
   margin-bottom: 0.5rem;
 }
 
 .soon p {
   margin: 0;
+  color: #F4ECD8;
 }
 
 @media (max-width: 389px) {
@@ -123,7 +125,6 @@ main {
 @media (min-width: 700px) {
   .hero h1 { font-size: 3.25rem; }
 
-  /* Override the shared landing page 2-column card rule up to 800 px. */
   .cards {
     grid-template-columns: 1fr;
   }
@@ -151,7 +152,8 @@ main {
     gap: 1.25rem;
   }
 
+  img.hero-art,
   .hero-art {
-    max-width: 32rem;
+    max-width: 40rem;
   }
 }

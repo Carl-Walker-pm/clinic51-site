@@ -36,9 +36,11 @@
         </svg>
         <span>CLINIC 51</span>
       </a>
-      <nav aria-label="Site">
+            <nav aria-label="Site">
         <ul>
           <li><a href="/">Home</a></li>
+          <li><a href="/departments/">Departments</a></li>
+          <li><a href="/booking/">Booking</a></li>
         </ul>
       </nav>
     </div>
@@ -47,34 +49,20 @@
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-h">
       <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li aria-current="page"><span>POCUS</span></li>
+        </ol>
+      </nav>
         <div class="notice">
           <p>General information only. Not medical advice. This page does not offer or book any exam. Not part of the clinic's services.</p>
         </div>
         <h1 id="hero-h">Point-of-Care Ultrasound</h1>
-        <p class="lead">This page holds general notes on point-of-care ultrasound, also called POCUS. It is for reading only, and it is not part of a visit or an exam. The notes belong to the concept of the house as a page of public information. Details will be added as they are ready, and no exam is offered or booked here.</p>
+        <p class="lead">This page holds general notes on point-of-care ultrasound, also called POCUS. It is for reading only, and it is not part of a visit or an exam. The notes belong to the concept of the <a href="/the-house/">house</a> as a page of public information. Details will be added as they are ready, and no exam is offered or booked here. The five <a href="/departments/">departments</a> and the <a href="/map/">site map</a> belong to the same folio.</p>
         <p class="status">Details coming soon.</p>
 
-        <svg class="hero-art" viewBox="-12 0 584 258" width="584" height="258" role="img" aria-label="A simple abstract drawing of a rounded probe and curved sound-wave arcs.">
-          <circle cx="48" cy="40" r="20" fill="#B8912F"></circle>
-          <rect x="45" y="8" width="6" height="10" rx="3" fill="#B8912F"></rect>
-          <rect x="45" y="62" width="6" height="10" rx="3" fill="#B8912F"></rect>
-          <rect x="16" y="37" width="10" height="6" rx="3" fill="#B8912F"></rect>
-          <rect x="70" y="37" width="10" height="6" rx="3" fill="#B8912F"></rect>
-
-          <rect x="0" y="210" width="560" height="40" fill="#14213D"></rect>
-          <path d="M0 210h560v8H0z" fill="#14213D"></path>
-
-          <!-- rounded probe, no brand marks -->
-          <rect x="118" y="118" width="64" height="92" rx="16" fill="#F4ECD8"></rect>
-          <rect x="130" y="132" width="40" height="52" rx="8" fill="#14213D"></rect>
-          <rect x="138" y="196" width="24" height="22" rx="4" fill="#B8912F"></rect>
-
-          <!-- concentric sound-wave arcs -->
-          <path d="M200 150 A 70 70 0 0 1 200 210" fill="none" stroke="#B8912F" stroke-width="6" stroke-linecap="round"></path>
-          <path d="M230 130 A 110 110 0 0 1 230 230" fill="none" stroke="#B8912F" stroke-width="6" stroke-linecap="round"></path>
-          <path d="M262 112 A 150 150 0 0 1 262 248" fill="none" stroke="#F4ECD8" stroke-width="5" stroke-linecap="round"></path>
-          <path d="M296 96 A 190 190 0 0 1 296 264" fill="none" stroke="#B8912F" stroke-width="4" stroke-linecap="round"></path>
-        </svg>
+        <img class="hero-art" src="/ornaments/plates/pocus.svg" width="480" height="220" alt="An engraved line drawing of a rounded probe and curved sound-wave arcs, set in a double frame.">
       </div>
     </section>
 
@@ -91,43 +79,25 @@
         <h2 id="topics-h">On This Page</h2>
         <ul class="cards">
           <li class="card">
-            <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
-              <circle cx="24" cy="24" r="22" fill="#14213D"></circle>
-              <rect x="10" y="22" width="10" height="16" rx="3" fill="#B8912F"></rect>
-              <path d="M22 26 A 8 8 0 0 1 22 36" fill="none" stroke="#B8912F" stroke-width="2.4" stroke-linecap="round"></path>
-              <path d="M26 22 A 14 14 0 0 1 26 40" fill="none" stroke="#F4ECD8" stroke-width="2.2" stroke-linecap="round"></path>
-            </svg>
+            <img class="emblem" src="/ornaments/icons/pocus.svg" width="64" height="64" alt="" aria-hidden="true">
             <h3>A Portable Bedside Exam</h3>
             <p>Point-of-care ultrasound, or POCUS, brings portable ultrasound technology directly to the patient's bedside. It provides real-time visualization of anatomical structures.</p>
             <p class="note">Source: <a href="https://www.aium.org/practice-topics/point-of-care-ultrasound" rel="noopener">Point of Care Ultrasound - AIUM</a></p>
           </li>
           <li class="card">
-            <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
-              <circle cx="24" cy="24" r="22" fill="#14213D"></circle>
-              <path d="M14 30 L24 12 L34 30" fill="none" stroke="#B8912F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-              <circle cx="24" cy="32" r="3" fill="#F4ECD8"></circle>
-            </svg>
+            <img class="emblem" src="/ornaments/icons/pocus.svg" width="64" height="64" alt="" aria-hidden="true">
             <h3>How an Image Is Made</h3>
             <p>Ultrasound imaging (sonography) uses high-frequency sound waves to view inside the body. Because the images are captured in real time, they can also show movement of the body's internal organs as well as blood flowing through the blood vessels. The image is produced from the reflection of the waves off body structures. The strength of the sound signal and the time it takes for the wave to travel through the body provide the information needed to produce an image.</p>
             <p class="note">Source: <a href="https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging" rel="noopener">Ultrasound Imaging | FDA</a></p>
           </li>
           <li class="card">
-            <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
-              <circle cx="24" cy="24" r="22" fill="#14213D"></circle>
-              <rect x="14" y="16" width="20" height="16" rx="3" fill="#B8912F"></rect>
-              <rect x="18" y="20" width="5" height="8" fill="#14213D"></rect>
-              <rect x="25" y="20" width="5" height="8" fill="#14213D"></rect>
-            </svg>
+            <img class="emblem" src="/ornaments/icons/pocus.svg" width="64" height="64" alt="" aria-hidden="true">
             <h3>During an Exam</h3>
             <p>In an ultrasound exam, a transducer (probe) is placed directly on the skin or inside a body opening. A thin layer of gel is applied to the skin so that the ultrasound waves are transmitted from the transducer through the gel into the body.</p>
             <p class="note">Source: <a href="https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging" rel="noopener">Ultrasound Imaging | FDA</a></p>
           </li>
           <li class="card">
-            <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
-              <circle cx="24" cy="24" r="22" fill="#14213D"></circle>
-              <path d="M16 30c0-8 4-14 8-14s8 6 8 14" fill="none" stroke="#B8912F" stroke-width="2.5" stroke-linecap="round"></path>
-              <circle cx="24" cy="16" r="2.5" fill="#F4ECD8"></circle>
-            </svg>
+            <img class="emblem" src="/ornaments/icons/pocus.svg" width="64" height="64" alt="" aria-hidden="true">
             <h3>Sound Waves, Not X-Rays</h3>
             <p>Unlike X-ray imaging, there is no ionizing radiation exposure associated with ultrasound imaging.</p>
             <p class="note">Source: <a href="https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging" rel="noopener">Ultrasound Imaging | FDA</a></p>
@@ -164,6 +134,18 @@
         </div>
       </div>
     </section>
+      <section class="see-also" aria-labelledby="see-also-h">
+      <div class="wrap">
+        <h2 id="see-also-h">See also</h2>
+        <ul>
+          <li><a href="/departments/">The five departments</a></li>
+          <li><a href="/the-house/">The house</a></li>
+          <li><a href="/booking/">Booking</a></li>
+          <li><a href="/map/">Site map</a></li>
+          <li><a href="/">Clinic 51 home</a></li>
+        </ul>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -172,8 +154,11 @@
       <p>This site uses Umami to count visits. It sets no cookies and does not record personal or health information.</p>
       <p class="note">This site was made with AI.</p>
       <nav aria-label="Site pages">
-        <ul class="site-pages">
+                <ul class="site-pages">
           <li><a href="/">Home</a></li>
+          <li><a href="/the-house/">The House</a></li>
+          <li><a href="/departments/">Departments</a></li>
+          <li><a href="/booking/">Booking</a></li>
           <li><a href="/pets/">Pets</a></li>
           <li><a href="/estate/">Estate</a></li>
           <li><a href="/fragrance/">Fragrance</a></li>

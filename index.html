@@ -28,17 +28,17 @@
 
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="#main">
+      <a class="brand" href="/">
         <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
           <rect width="40" height="40" rx="8" fill="#B8912F"></rect>
           <text x="20" y="27" text-anchor="middle" font-family="Cinzel, Times New Roman, serif" font-size="18" font-weight="700" fill="#0B1328">51</text>
         </svg>
         <span>CLINIC 51</span>
       </a>
-      <nav aria-label="On this page">
+      <nav aria-label="Site">
         <ul>
-          <li><a href="#departments">Departments</a></li>
-          <li><a href="#booking">Booking</a></li>
+          <li><a href="/departments/">Departments</a></li>
+          <li><a href="/booking/">Booking</a></li>
         </ul>
       </nav>
     </div>
@@ -47,62 +47,64 @@
   <main id="main" tabindex="-1">
     <section class="hero hero-imperial" aria-labelledby="hero-h">
       <div class="wrap">
-        <img class="imp-crest" src="/ornaments/crest.svg" width="136" height="172" alt="" aria-hidden="true">
-        <h1 id="hero-h">Clinic 51</h1>
-        <p class="imp-motto"><i lang="la">Non est ad astra mollis e terris via.</i> There is no easy road from the earth to the stars. <span class="imp-motto-src">Seneca, Hercules Furens, line 437.</span></p>
-        
-        <p class="lead"><span class="sc">Clinic 51</span> keeps its doors in Spokane, Washington. The house is conceived as a single establishment in which several departments are gathered under one roof, each a room in a larger idea. What is set down here is a view of that idea: its shape, its parts, and the quiet order by which they are arranged. Particulars of practice are not yet offered; the page is a portrait of the concept, held still for those who wish to study it.</p>
-        <p class="status">Booking opens soon.</p>
+        <a class="block-link hero-enter" href="/the-house/">
+          <img class="imp-crest" src="/ornaments/crest.svg" width="136" height="172" alt="" aria-hidden="true">
+          <h1 id="hero-h">Clinic 51</h1>
+          <p class="imp-motto"><i lang="la">Non est ad astra mollis e terris via.</i> There is no easy road from the earth to the stars. <span class="imp-motto-src">Seneca, Hercules Furens, line 437.</span></p>
+          <p class="status">Booking opens soon.</p>
+          <span class="enter">Enter the house</span>
+        </a>
+        <p class="lead"><span class="sc">Clinic 51</span> keeps its doors in Spokane, Washington. The <a href="/the-house/">house</a> is conceived as a single establishment in which several <a href="/departments/">departments</a> are gathered under one roof, each a room in a larger idea. What is set down here is a view of that idea: its shape, its parts, and the quiet order by which they are arranged. Particulars of practice are not yet offered; the page is a portrait of the concept, held still for those who wish to study it.</p>
       </div>
     </section>
 
     <section id="departments" aria-labelledby="dep-h">
       <div class="wrap">
-        <h2 id="dep-h">The Five Departments of the House</h2>
+        <a class="block-link section-head" href="/departments/">
+          <h2 id="dep-h">The Five Departments of the House</h2>
+          <span class="enter">Enter the departments</span>
+        </a>
+        <p class="section-lead">Each department has a leaf of its own. <a href="/booking/">Booking</a> has not yet opened, and none of these rooms receives a request for a time to visit.</p>
         <ul class="cards">
-          <li class="card">
-            <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
-              <circle cx="24" cy="24" r="22" fill="#14213D"></circle>
-              <path d="M24 11c3.5 0 6 2.3 6 5.5v6c0 1.1.2 2.2.6 3.2 1.4 3.3-.5 7-2.7 8.2-1 .5-1.7-.1-2.1-1.4-.5-1.3-1.4-2-2.8-2s-2.3.7-2.8 2c-.4 1.3-1.1 1.9-2.1 1.4-2.2-1.2-4.1-4.9-2.7-8.2.4-1 .6-2.1.6-3.2v-6c0-3.2 2.5-5.5 6-5.5z" fill="#B8912F"></path>
-            </svg>
-            <h3>The Dental Department</h3>
-            <p>The Dental Department is one room in the concept of the house, given to cosmetic dentistry and dental implants. It is set down here as a part of the whole, not as a separate enterprise. The work named on this page is the outline of the idea, not a schedule of visits. Further particulars are not yet given.</p>
+          <li>
+            <a class="card card-link" href="/departments/dental/">
+              <img class="emblem" src="/ornaments/icons/dental.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>The Dental Department</h3>
+              <p>The Dental Department is one room in the concept of the house, given to cosmetic dentistry and dental implants. It is set down here as a part of the whole, not as a separate enterprise. The work named on this page is the outline of the idea, not a schedule of visits. Further particulars are not yet given.</p>
+              <span class="enter">Enter the department</span>
+            </a>
           </li>
-          <li class="card">
-            <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
-              <circle cx="24" cy="24" r="22" fill="#14213D"></circle>
-              <circle cx="18" cy="17" r="4" fill="#B8912F"></circle>
-              <circle cx="31" cy="20" r="3" fill="#B8912F"></circle>
-              <path d="M11 35c0-6 3-10 7-10s7 4 7 10zM25 35c0-5 3-8 6-8s6 3 6 8z" fill="#B8912F"></path>
-            </svg>
-            <h3>The Family Care Department</h3>
-            <p>The Family Care Department belongs to the same house, and is conceived as care for the whole family, from a child's first check-up to an adult's regular visit. In the plan of the establishment it stands beside the other departments, a single part of a wider design. This page records that place in the concept. It does not open a book of appointments.</p>
+          <li>
+            <a class="card card-link" href="/departments/family-care/">
+              <img class="emblem" src="/ornaments/icons/family-care.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>The Family Care Department</h3>
+              <p>The Family Care Department belongs to the same house, and is conceived as care for the whole family, from a child's first check-up to an adult's regular visit. In the plan of the establishment it stands beside the other departments, a single part of a wider design. This page records that place in the concept. It does not open a book of appointments.</p>
+              <span class="enter">Enter the department</span>
+            </a>
           </li>
-          <li class="card">
-            <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
-              <circle cx="24" cy="24" r="22" fill="#14213D"></circle>
-              <path d="M8 24c5-8 11-11 16-11s11 3 16 11c-5 8-11 11-16 11S13 32 8 24z" fill="#B8912F"></path>
-              <circle cx="24" cy="24" r="5" fill="#14213D"></circle>
-            </svg>
-            <h3>The Ophthalmology Department</h3>
-            <p>The Ophthalmology Department is entered in the concept as the room for eye care and vision checks. It occupies its share of the house alongside the other departments, and is described here only in that light. The page does not set out a programme of examinations. It offers a view of the part, and of its belonging to the whole.</p>
+          <li>
+            <a class="card card-link" href="/departments/ophthalmology/">
+              <img class="emblem" src="/ornaments/icons/ophthalmology.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>The Ophthalmology Department</h3>
+              <p>The Ophthalmology Department is entered in the concept as the room for eye care and vision checks. It occupies its share of the house alongside the other departments, and is described here only in that light. The page does not set out a programme of examinations. It offers a view of the part, and of its belonging to the whole.</p>
+              <span class="enter">Enter the department</span>
+            </a>
           </li>
-          <li class="card">
-            <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
-              <circle cx="24" cy="24" r="22" fill="#14213D"></circle>
-              <path d="M14 20h20v10H22l-6 5v-5h-2z" fill="#B8912F"></path>
-            </svg>
-            <h3>The Psychotherapy Department</h3>
-            <p>The Psychotherapy Department is conceived as a quiet room for talking therapy and mental-health support. In the arrangement of the house it is one chamber among five, held in the same design. What is written here is a note on that place in the concept. No course of care is offered on this page, and no outcome is promised.</p>
+          <li>
+            <a class="card card-link" href="/departments/psychotherapy/">
+              <img class="emblem" src="/ornaments/icons/psychotherapy.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>The Psychotherapy Department</h3>
+              <p>The Psychotherapy Department is conceived as a quiet room for talking therapy and mental-health support. In the arrangement of the house it is one chamber among five, held in the same design. What is written here is a note on that place in the concept. No course of care is offered on this page, and no outcome is promised.</p>
+              <span class="enter">Enter the department</span>
+            </a>
           </li>
-          <li class="card">
-            <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
-              <circle cx="24" cy="24" r="22" fill="#14213D"></circle>
-              <path d="M12 20h6l8-6v20l-8-6h-6z" fill="#B8912F"></path>
-              <path d="M30 18c3 3 3 9 0 12M33 15c5 5 5 13 0 18" stroke="#B8912F" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
-            </svg>
-            <h3>The Speech Therapy Department</h3>
-            <p>The Speech Therapy Department is set down for speech and language therapy, as one of the five parts of the house. It is named here so that the concept may be seen complete, each department in its order. This page does not undertake the work; it only records the room in the plan. Further notes are not yet given.</p>
+          <li>
+            <a class="card card-link" href="/departments/speech-therapy/">
+              <img class="emblem" src="/ornaments/icons/speech-therapy.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>The Speech Therapy Department</h3>
+              <p>The Speech Therapy Department is set down for speech and language therapy, as one of the five parts of the house. It is named here so that the concept may be seen complete, each department in its order. This page does not undertake the work; it only records the room in the plan. Further notes are not yet given.</p>
+              <span class="enter">Enter the department</span>
+            </a>
           </li>
         </ul>
       </div>
@@ -113,16 +115,25 @@
         <h2 id="how-h">The Order of Things</h2>
         <ol class="steps">
           <li>
-            <h3>First, Choose a Department</h3>
-            <p>First, consider the five departments as they are set out upon this page, each a part of the house's concept. The account is still incomplete in its particulars, yet it is enough to show the shape of the whole. Read them as rooms in one design, not as a menu of visits. The house is offered here to be studied, not to be entered in haste.</p>
+            <a class="block-link" href="/departments/">
+              <h3>First, Choose a Department</h3>
+              <p>First, consider the five departments as they are set out upon this page, each a part of the house's concept. The account is still incomplete in its particulars, yet it is enough to show the shape of the whole. Read them as rooms in one design, not as a menu of visits. The house is offered here to be studied, not to be entered in haste.</p>
+              <span class="enter">Enter the departments</span>
+            </a>
           </li>
           <li>
-            <h3>Then, Await the Opening of Booking</h3>
-            <p>Online booking has not yet opened. The house is shown here as an idea in preparation, and the page does not yet receive requests for a time to visit. Those who study the concept may look in again when that part of the design is ready. No date is named for that opening.</p>
+            <a class="block-link" href="/booking/">
+              <h3>Then, Await the Opening of Booking</h3>
+              <p>Online booking has not yet opened. The house is shown here as an idea in preparation, and the page does not yet receive requests for a time to visit. Those who study the concept may look in again when that part of the design is ready. No date is named for that opening.</p>
+              <span class="enter">Enter the booking page</span>
+            </a>
           </li>
           <li>
-            <h3>At Last, Ask for a Visit</h3>
-            <p>When booking opens, a visitor may ask for a time to visit. Until then the page invites only a careful reading of the plan. No place is held in advance, and no appointment is made from this site. The next step, when it exists, will be described here.</p>
+            <a class="block-link" href="/booking/">
+              <h3>At Last, Ask for a Visit</h3>
+              <p>When booking opens, a visitor may ask for a time to visit. Until then the page invites only a careful reading of the plan. No place is held in advance, and no appointment is made from this site. The next step, when it exists, will be described here.</p>
+              <span class="enter">Enter the booking page</span>
+            </a>
           </li>
         </ol>
       </div>
@@ -130,10 +141,105 @@
 
     <section id="booking" aria-labelledby="book-h">
       <div class="wrap">
-        <div class="booking">
+        <a class="block-link booking" href="/booking/">
           <h2 id="book-h">Booking opens soon.</h2>
           <p>Online booking has not yet opened. We beg you to return before long. The thought of the house is set out above, in stillness, for patrons who wish to understand its form. Nothing further is asked of the reader on this page, and nothing is arranged from it.</p>
-        </div>
+          <span class="enter">Enter the booking page</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="rooms" aria-labelledby="rooms-h">
+      <div class="wrap">
+        <h2 id="rooms-h">Further Rooms of the House</h2>
+        <p class="section-lead">Beyond the departments, the folio holds other rooms. The <a href="/map/">site map</a> lists them all, so that the concept may be taken in without hurry.</p>
+        <ul class="cards">
+          <li>
+            <a class="card card-link" href="/pets/">
+              <img class="emblem" src="/ornaments/icons/pets.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>Pets</h3>
+              <p>Pets is a page for children, families, and the animals who share their days.</p>
+              <span class="enter">Enter the pets page</span>
+            </a>
+          </li>
+          <li>
+            <a class="card card-link" href="/estate/">
+              <img class="emblem" src="/ornaments/icons/estate.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>Estate</h3>
+              <p>Estate gathers several crafts in one concept, from building work to warehouse storage.</p>
+              <span class="enter">Enter the estate page</span>
+            </a>
+          </li>
+          <li>
+            <a class="card card-link" href="/fragrance/">
+              <img class="emblem" src="/ornaments/icons/fragrance.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>Fragrance</h3>
+              <p>Fragrance holds general notes on scent, home aromas, and essential oils, for reading only.</p>
+              <span class="enter">Enter the fragrance page</span>
+            </a>
+          </li>
+          <li>
+            <a class="card card-link" href="/art/">
+              <img class="emblem" src="/ornaments/icons/art.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>Art</h3>
+              <p>Art holds general notes on drawing, painting, clay, and collage, as a page for reading.</p>
+              <span class="enter">Enter the art page</span>
+            </a>
+          </li>
+          <li>
+            <a class="card card-link" href="/gamut/">
+              <img class="emblem" src="/ornaments/icons/gamut.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>Gamut</h3>
+              <p>Gamut is a concept for self-paced learning, with a simple prototype you can try.</p>
+              <span class="enter">Enter the gamut page</span>
+            </a>
+          </li>
+          <li>
+            <a class="card card-link" href="/pocus/">
+              <img class="emblem" src="/ornaments/icons/pocus.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>POCUS</h3>
+              <p>Point-of-care ultrasound is set down here as a page of general notes, not as an exam.</p>
+              <span class="enter">Enter the POCUS page</span>
+            </a>
+          </li>
+          <li>
+            <a class="card card-link" href="/hico/">
+              <img class="emblem" src="/ornaments/icons/hico.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>Hico Motoclub</h3>
+              <p>Hico Motoclub is a page of fiction: an invented riders' club, not part of the clinic's services.</p>
+              <span class="enter">Enter the Hico page</span>
+            </a>
+          </li>
+          <li>
+            <a class="card card-link" href="/club/">
+              <img class="emblem" src="/ornaments/icons/club.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>Club51</h3>
+              <p>Club51 is a neighbouring hall of the folio, with its own chambers and university.</p>
+              <span class="enter">Enter Club51</span>
+            </a>
+          </li>
+          <li>
+            <a class="card card-link" href="/map/">
+              <img class="emblem" src="/ornaments/icons/map.svg" width="64" height="64" alt="" aria-hidden="true">
+              <h3>Site Map</h3>
+              <p>The site map is the catalogue of every page already written on this site.</p>
+              <span class="enter">Enter the site map</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="see-also" aria-labelledby="see-also-h">
+      <div class="wrap">
+        <h2 id="see-also-h">See also</h2>
+        <ul>
+          <li><a href="/the-house/">The house</a></li>
+          <li><a href="/departments/">The five departments</a></li>
+          <li><a href="/booking/">Booking</a></li>
+          <li><a href="/map/">Site map</a></li>
+          <li><a href="/club/">Club51</a></li>
+          <li><a href="/hico/">Hico Motoclub</a></li>
+        </ul>
       </div>
     </section>
   </main>
@@ -146,6 +252,9 @@
       <nav aria-label="Site pages">
         <ul class="site-pages">
           <li><a href="/" aria-current="page">Home</a></li>
+          <li><a href="/the-house/">The House</a></li>
+          <li><a href="/departments/">Departments</a></li>
+          <li><a href="/booking/">Booking</a></li>
           <li><a href="/pets/">Pets</a></li>
           <li><a href="/estate/">Estate</a></li>
           <li><a href="/fragrance/">Fragrance</a></li>
@@ -156,13 +265,12 @@
           <li><a href="/club/">Club</a></li>
           <li><a href="/map/">Site Map</a></li>
         </ul>
-      
+      </nav>
       <p class="imp-footer-marks" aria-hidden="true">
         <img class="imp-monogram" src="/ornaments/monogram-51.svg" width="52" height="52" alt="">
         <img class="imp-seal" src="/ornaments/seal.svg" width="72" height="72" alt="">
         <img class="imp-mark" src="/ornaments/mark-one-percent.svg" width="28" height="42" alt="">
       </p>
-</nav>
     </div>
   </footer>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c13f20d6-bdd0-4fa6-90cb-39bbf5c5a12a"></script>

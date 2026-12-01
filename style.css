@@ -919,3 +919,365 @@ body.imp-calm .lead::first-letter {
     gap: 2.5rem 3rem;
   }
 }
+
+
+/* —— Departments, block links, Wikipedia-style inline links —— */
+
+img.emblem,
+.emblem {
+  display: block;
+  width: 3.25rem;
+  height: 3.25rem;
+  margin: 0 0 1.15rem;
+  flex: 0 0 auto;
+}
+
+img.hero-art {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+  height: auto;
+  margin: 2rem auto 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+}
+
+/* Prose links: gold underline, offset, distinct visited and focus. */
+main p a,
+main .lead a,
+main li a,
+main .section-lead a,
+.see-also a,
+.crumbs a,
+.dept-turn a,
+.map-list a {
+  color: var(--imp-gold-light);
+  text-decoration: underline;
+  text-decoration-color: var(--imp-gold);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+}
+
+main p a:visited,
+main .lead a:visited,
+main li a:visited,
+main .section-lead a:visited,
+.see-also a:visited,
+.crumbs a:visited,
+.dept-turn a:visited,
+.map-list a:visited {
+  color: var(--imp-parchment);
+  text-decoration-color: var(--imp-gold-ink, #7A5C12);
+}
+
+main p a:hover,
+main .lead a:hover,
+main li a:hover,
+main .section-lead a:hover,
+.see-also a:hover,
+.crumbs a:hover,
+.dept-turn a:hover,
+.map-list a:hover {
+  color: var(--imp-ivory);
+  text-decoration-color: var(--imp-gold-light);
+}
+
+main p a:focus-visible,
+main .lead a:focus-visible,
+main li a:focus-visible,
+main .section-lead a:focus-visible,
+.see-also a:focus-visible,
+.crumbs a:focus-visible,
+.dept-turn a:focus-visible,
+.map-list a:focus-visible {
+  color: var(--imp-ivory);
+  outline: 2px solid var(--imp-gold-light);
+  outline-offset: 3px;
+  text-decoration-color: var(--imp-gold-light);
+}
+
+body.imp-calm main p a,
+body.imp-calm main .lead a,
+body.imp-calm main li a,
+body.imp-calm main .section-lead a,
+body.imp-calm .see-also a,
+body.imp-calm .crumbs a,
+body.imp-calm .map-list a {
+  color: var(--imp-oxblood);
+  text-decoration-color: var(--imp-gold-ink, #7A5C12);
+}
+
+body.imp-calm main p a:visited,
+body.imp-calm main .lead a:visited,
+body.imp-calm main li a:visited,
+body.imp-calm main .section-lead a:visited,
+body.imp-calm .see-also a:visited,
+body.imp-calm .crumbs a:visited,
+body.imp-calm .map-list a:visited {
+  color: var(--imp-navy);
+  text-decoration-color: var(--imp-navy);
+}
+
+body.imp-calm main p a:hover,
+body.imp-calm main .lead a:hover,
+body.imp-calm main li a:hover,
+body.imp-calm main .section-lead a:hover,
+body.imp-calm .see-also a:hover,
+body.imp-calm .crumbs a:hover,
+body.imp-calm .map-list a:hover,
+body.imp-calm main p a:focus-visible,
+body.imp-calm main .lead a:focus-visible,
+body.imp-calm main li a:focus-visible,
+body.imp-calm main .section-lead a:focus-visible,
+body.imp-calm .see-also a:focus-visible,
+body.imp-calm .crumbs a:focus-visible,
+body.imp-calm .map-list a:focus-visible {
+  color: var(--imp-navy);
+  text-decoration-color: var(--imp-navy);
+}
+
+body.imp-calm main p a:focus-visible,
+body.imp-calm main .lead a:focus-visible,
+body.imp-calm main li a:focus-visible,
+body.imp-calm main .section-lead a:focus-visible,
+body.imp-calm .see-also a:focus-visible,
+body.imp-calm .crumbs a:focus-visible,
+body.imp-calm .map-list a:focus-visible {
+  outline: 2px solid var(--imp-navy);
+  outline-offset: 3px;
+}
+
+/* Whole-block landings: never nest anchors inside these. */
+a.card,
+a.card-link,
+a.block-link {
+  color: inherit;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+a.card:visited,
+a.card-link:visited,
+a.block-link:visited {
+  color: inherit;
+}
+
+a.card:hover,
+a.card-link:hover,
+a.block-link:hover,
+a.card:focus-visible,
+a.card-link:focus-visible,
+a.block-link:focus-visible {
+  border-color: var(--imp-gold-light);
+  box-shadow: 0 0 0 1px var(--imp-gold-light);
+  color: inherit;
+  text-decoration: none;
+}
+
+a.card:focus-visible,
+a.card-link:focus-visible,
+a.block-link:focus-visible {
+  outline: 2px solid var(--imp-gold-light);
+  outline-offset: 3px;
+}
+
+body.imp-calm a.card:hover,
+body.imp-calm a.card-link:hover,
+body.imp-calm a.block-link:hover,
+body.imp-calm a.card:focus-visible,
+body.imp-calm a.card-link:focus-visible,
+body.imp-calm a.block-link:focus-visible {
+  border-color: var(--imp-navy);
+  box-shadow: 0 0 0 1px var(--imp-navy);
+}
+
+body.imp-calm a.card:focus-visible,
+body.imp-calm a.card-link:focus-visible,
+body.imp-calm a.block-link:focus-visible {
+  outline-color: var(--imp-navy);
+}
+
+.enter {
+  margin-top: auto;
+  padding-top: 1.15rem;
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--imp-gold-light);
+}
+
+body.imp-calm .enter { color: var(--imp-navy); }
+
+a.card:hover .enter,
+a.card-link:hover .enter,
+a.block-link:hover .enter,
+a.card:focus-visible .enter,
+a.card-link:focus-visible .enter,
+a.block-link:focus-visible .enter {
+  color: var(--imp-ivory);
+}
+
+body.imp-calm a.card:hover .enter,
+body.imp-calm a.block-link:hover .enter,
+body.imp-calm a.card:focus-visible .enter,
+body.imp-calm a.block-link:focus-visible .enter {
+  color: var(--imp-oxblood);
+}
+
+/* Hero and booking as a single destination, lead kept outside for wiki links. */
+a.block-link.hero-enter {
+  display: block;
+  max-width: 42rem;
+  margin: 0 auto 1.75rem;
+  padding: 0.5rem 1rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  text-decoration: none;
+  color: inherit;
+  min-height: 0;
+}
+
+a.block-link.hero-enter .enter {
+  margin-top: 1.15rem;
+  padding-top: 0;
+}
+
+a.block-link.hero-enter:hover,
+a.block-link.hero-enter:focus-visible {
+  border-color: var(--imp-gold);
+}
+
+a.booking.block-link {
+  display: block;
+  min-height: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+a.booking.block-link .enter { color: var(--imp-gold-light); }
+
+.section-head {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  padding: 0.25rem 0.4rem 1rem;
+  margin: 0 0 0.5rem;
+  max-width: var(--imp-measure);
+}
+
+a.section-head { min-height: 0; }
+
+a.section-head h2 { margin-bottom: 0.65rem; }
+
+a.section-head .enter { margin-top: 0; padding-top: 0; display: inline-block; }
+
+.section-lead {
+  max-width: var(--imp-measure);
+  margin: 0 0 1.75rem;
+}
+
+/* Steps whose only child is a landing link fill the existing panel. */
+.steps li:has(> a.block-link) {
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+.steps li > a.block-link {
+  background: var(--imp-navy);
+  border: 1px solid var(--imp-gold);
+  border-radius: 2px;
+  padding: 2rem 1.7rem 1.85rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+body.imp-calm .steps li > a.block-link {
+  background: var(--imp-parchment);
+  border-color: var(--imp-navy);
+  color: var(--imp-ink);
+}
+
+/* Breadcrumbs */
+.crumbs {
+  margin: 0 0 1.5rem;
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-imperial .crumbs,
+.hero .crumbs {
+  text-align: left;
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.crumbs li { color: var(--imp-parchment); }
+
+.crumbs li:not(:last-child)::after {
+  content: "/";
+  margin: 0 0.55rem;
+  color: var(--imp-gold);
+  text-decoration: none;
+}
+
+.crumbs a { color: var(--imp-gold-light); }
+.crumbs [aria-current="page"] span { color: var(--imp-ivory); }
+
+body.imp-calm .crumbs li { color: var(--imp-ink); }
+body.imp-calm .crumbs li:not(:last-child)::after { color: var(--imp-gold-ink, #7A5C12); }
+body.imp-calm .crumbs [aria-current="page"] span { color: var(--imp-navy); }
+
+/* See also */
+.see-also {
+  padding: 3.5rem 0 4rem;
+}
+
+.see-also h2 { margin-bottom: 1.15rem; }
+
+.see-also ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+
+/* Neighbouring departments */
+.dept-turn {
+  padding: 0 0 3.5rem;
+}
+
+.dept-turn .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+
+.dept-turn a.turn {
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.86rem;
+  letter-spacing: 0.06em;
+  max-width: 22rem;
+}
+
+/* 9-up rooms grid uses the standard 6-col / span-2 rule (three a row). */
