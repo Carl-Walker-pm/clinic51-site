@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 440" width="200" height="440" role="img" aria-labelledby="t">
+  <title id="t">Ionic column, flat gold line drawing</title>
+  <!-- Clinic 51 Imperial ornament. Original artwork, CC0. Flat ink, no gradients or filters. -->
+  <g fill="none" stroke="#B8912F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M30 40H170V52H30Z"/>
+    <path d="M40 52H160"/>
+    <path d="M44 60H156Q156 78 140 80H60Q44 78 44 60Z"/>
+    <path d="M64 80V92H136V80"/>
+    <path d="M64 92L68 372M136 92L132 372"/>
+    <path d="M74 92V372M83 92V372M92 92V372M101 92V372M110 92V372M119 92V372" stroke-width="1.8"/>
+    <path d="M60 372H140V384H60Z"/>
+    <path d="M52 384H148Q152 392 148 398H52Q48 392 52 384Z"/>
+    <path d="M36 398H164V416H36Z"/>
+    <path d="M24 416H176V428H24Z"/>
+  </g>
+  <g fill="none" stroke="#B8912F" stroke-width="2.5">
+    <path d="M44 62a14 14 0 1 0 14 14a9 9 0 1 0 -9 -9a4 4 0 1 0 4 4"/>
+    <path d="M156 62a14 14 0 1 1 -14 14a9 9 0 1 1 9 -9a4 4 0 1 1 -4 4"/>
+  </g>
+  <g fill="#B8912F"><circle cx="80" cy="46" r="2.5"/><circle cx="100" cy="46" r="2.5"/><circle cx="120" cy="46" r="2.5"/></g>
+</svg>

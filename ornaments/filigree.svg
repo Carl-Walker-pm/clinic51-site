@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120" width="600" height="120" role="img" aria-labelledby="t">
+  <title id="t">Victorian filigree panel, mirrored scrollwork</title>
+  <!-- Clinic 51 Imperial ornament. Original artwork, CC0. Flat ink, no gradients or filters. -->
+  <g fill="none" stroke="#B8912F" stroke-width="2" stroke-linecap="round">
+    <path d="M300 60C260 60 240 30 210 30C180 30 170 52 186 62C200 70 210 56 200 50M300 60C250 64 220 90 180 90C140 90 120 70 120 52C120 34 140 28 150 40C158 50 148 60 140 54M180 90C150 100 120 100 90 86C70 76 50 76 40 90C32 102 44 112 54 104M120 52C100 40 70 34 50 44"/>
+    <path d="M300 60C260 60 240 30 210 30C180 30 170 52 186 62C200 70 210 56 200 50M300 60C250 64 220 90 180 90C140 90 120 70 120 52C120 34 140 28 150 40C158 50 148 60 140 54M180 90C150 100 120 100 90 86C70 76 50 76 40 90C32 102 44 112 54 104M120 52C100 40 70 34 50 44" transform="matrix(-1 0 0 1 600 0)"/>
+  </g>
+  <path d="M300.00 60.00Q308.00 50.90 300.00 34.00Q292.00 50.90 300.00 60.00ZM300.00 60.00Q294.00 67.00 300.00 80.00Q306.00 67.00 300.00 60.00ZM210.00 30.00Q205.10 25.00 196.00 30.00Q205.10 35.00 210.00 30.00ZM390.00 30.00Q394.90 35.00 404.00 30.00Q394.90 25.00 390.00 30.00Z" fill="#B8912F"/>
+  <g fill="#B8912F"><circle cx="300" cy="60" r="6"/><circle cx="40" cy="90" r="3"/><circle cx="560" cy="90" r="3"/><circle cx="50" cy="44" r="2.5"/><circle cx="550" cy="44" r="2.5"/></g>
+</svg>

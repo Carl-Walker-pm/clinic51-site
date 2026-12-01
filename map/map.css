@@ -20,7 +20,7 @@
 .disclaimer .notice {
   margin: 0;
   padding: 1.1rem 1.2rem;
-  border: 2px solid #E8C658;
+  border: 2px solid #B8912F;
   border-radius: 12px;
   max-width: 44rem;
 }
@@ -33,7 +33,7 @@
 .disclaimer .notice p:last-child {
   margin-bottom: 0;
   font-weight: 400;
-  color: #D9CFE6;
+  color: #E9DDBF;
 }
 
 #about p {
@@ -42,14 +42,14 @@
 }
 
 .soon {
-  background: #E8C658;
-  color: #1B0B2E;
+  background: #B8912F;
+  color: #0B1328;
   border-radius: 16px;
   padding: 1.75rem 1.5rem;
 }
 
 .soon h2 {
-  color: #1B0B2E;
+  color: #0B1328;
   margin-bottom: 0.5rem;
 }
 
@@ -138,7 +138,7 @@
 }
 
 .map-list li {
-  background: #2A1545;
+  background: #14213D;
   border: 1px solid #5A3A7A;
   border-radius: 12px;
   padding: 1rem 1.15rem;
@@ -147,7 +147,7 @@
 
 .map-list a {
   font-weight: 700;
-  color: #E8C658;
+  color: #B8912F;
   text-decoration: none;
 }
 
@@ -159,7 +159,7 @@
 .map-list .desc {
   display: block;
   margin-top: 0.25rem;
-  color: #F5F0E6;
+  color: #F4ECD8;
 }
 
 .map-sub {

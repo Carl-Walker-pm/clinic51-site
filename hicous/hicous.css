@@ -2,8 +2,8 @@
 /* Adds to ../style.css; clinic 51 colours and type stay the same. */
 
 .fiction-banner {
-  background: #E8C658;
-  color: #1B0B2E;
+  background: #B8912F;
+  color: #0B1328;
   padding: 1.1rem 0 1.2rem;
   border-bottom: 1px solid #5A3A7A;
 }
@@ -50,13 +50,13 @@
   max-width: 100%;
   border-radius: 12px;
   border: 1px solid #5A3A7A;
-  background: #2A1545;
+  background: #14213D;
 }
 
 figcaption {
   margin: 0.5rem 0 0;
   font-size: 0.95rem;
-  color: #D9CFE6;
+  color: #E9DDBF;
 }
 
 .guide-body {
@@ -67,7 +67,7 @@ figcaption {
 .guide-body h1 {
   padding-bottom: 0.85rem;
   margin-bottom: 1.5rem;
-  border-bottom: 2px solid #E8C658;
+  border-bottom: 2px solid #B8912F;
   max-width: none;
 }
 
@@ -155,12 +155,12 @@ figcaption {
 }
 
 .page-nav a {
-  color: #F5F0E6;
+  color: #F4ECD8;
   text-decoration: none;
 }
 
 .page-nav a:hover,
 .page-nav a:focus-visible {
-  color: #E8C658;
+  color: #B8912F;
   text-decoration: underline;
 }

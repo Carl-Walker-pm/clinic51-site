@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 120" width="80" height="120" role="img" aria-labelledby="t">
+  <title id="t">Small invented mark: a single star inside a vial outline</title>
+  <!-- Clinic 51 Imperial ornament. Original artwork, CC0. Flat ink. Alternative to mark-one-percent.svg. -->
+  <g fill="none" stroke="#B8912F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M30 8H50M33 8V34Q14 44 14 72Q14 108 40 112Q66 108 66 72Q66 44 47 34V8"/>
+  </g>
+  <path d="M40.00,59.00L43.70,68.91L54.27,69.36L45.99,75.95L48.82,86.14L40.00,80.30L31.18,86.14L34.01,75.95L25.73,69.36L36.30,68.91Z" fill="#B8912F"/>
+</svg>

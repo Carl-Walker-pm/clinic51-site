@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="t">
+  <title id="t">Corner flourish, top-left (mirror for other corners)</title>
+  <!-- Clinic 51 Imperial ornament. Original artwork, CC0. Flat ink, no gradients or filters. -->
+  <g fill="none" stroke="#B8912F" stroke-width="2.5" stroke-linecap="round">
+    <path d="M10 190V40Q10 10 40 10H190"/>
+    <path d="M22 190V52Q22 22 52 22H190" stroke-width="1.8"/>
+    <path d="M34 150C34 90 60 60 96 56C120 54 132 70 124 84C116 98 96 92 100 78"/>
+    <path d="M150 34C90 34 60 60 56 96C54 120 70 132 84 124C98 116 92 96 78 100"/>
+    <path d="M40 40C60 44 70 56 72 72M40 40C44 60 56 70 72 72"/>
+  </g>
+  <path d="M34.00 150.00Q26.36 157.06 32.08 171.92Q40.30 158.28 34.00 150.00ZM150.00 34.00Q158.28 40.30 171.92 32.08Q157.06 26.36 150.00 34.00ZM72.00 72.00Q72.21 80.70 84.73 84.73Q80.70 72.21 72.00 72.00Z" fill="#B8912F"/>
+  <g fill="#B8912F"><circle cx="40" cy="40" r="5"/><circle cx="190" cy="10" r="3"/><circle cx="10" cy="190" r="3"/></g>
+</svg>

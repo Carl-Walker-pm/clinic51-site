@@ -7,45 +7,30 @@ html {
 }
 
 body {
-  background: #E6E2DA;
-  color: #2F2C28;
-  border-top-color: #5E6E62;
+  background: #F4ECD8;
+  color: #2B2118;
+  border-top-color: #B8912F;
 }
 
 a {
-  color: #3F5C54;
+  color: #6B1E2A;
 }
 
 a:focus-visible,
 .skip:focus,
 .skip:focus-visible,
 button:focus-visible {
-  outline: 3px solid #2F2C28;
+  outline: 3px solid #14213D;
   outline-offset: 3px;
 }
 
 .skip {
-  background: #3F5C54;
-  color: #F3F0EA;
-}
-
-header.site {
-  background: #DDD8CF;
-  border-bottom: 1px solid #C4BFB5;
-}
-
-.brand,
-nav a {
-  color: #2F2C28;
-}
-
-nav a:hover,
-nav a:focus-visible {
-  color: #3F5C54;
+  background: #14213D;
+  color: #F4ECD8;
 }
 
 h1, h2, h3 {
-  color: #2F2C28;
+  color: #14213D;
 }
 
 section {
@@ -86,10 +71,10 @@ section {
 .disclaimer .notice {
   margin: 0;
   padding: 1.1rem 1.2rem;
-  border: 2px solid #5E6E62;
-  border-radius: 12px;
+  border: 2px solid #14213D;
+  border-radius: 2px;
   max-width: 44rem;
-  background: #F3F0EA;
+  background: #E9DDBF;
 }
 
 .disclaimer .notice p {
@@ -145,8 +130,8 @@ section {
   min-height: 3.25rem;
   padding: 0.7rem 1.2rem;
   margin-top: 1.25rem;
-  background: #3F5C54;
-  color: #F3F0EA;
+  background: #14213D;
+  color: #F4ECD8;
   font-weight: 700;
   text-decoration: none;
   border-radius: 8px;
@@ -154,20 +139,8 @@ section {
 
 .proto-link:hover,
 .proto-link:focus-visible {
-  color: #F3F0EA;
+  color: #F4ECD8;
   text-decoration: underline;
-}
-
-footer {
-  color: #5C5852;
-}
-
-.note {
-  color: #5C5852;
-}
-
-footer .site-pages a {
-  color: #3F5C54;
 }
 
 /* Motion stays off, including when the user asks for less motion. */

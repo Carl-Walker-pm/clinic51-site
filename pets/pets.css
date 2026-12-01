@@ -21,7 +21,7 @@ main {
 .disclaimer {
   margin: 1.25rem 0 0;
   padding: 1rem 1.15rem;
-  border: 2px solid #E8C658;
+  border: 2px solid #B8912F;
   border-radius: 20px;
   max-width: 42rem;
 }
@@ -62,8 +62,8 @@ main {
 .kind-list li,
 .card {
   background: #FFF6EA;
-  color: #1B0B2E;
-  border: 2px solid #E8C658;
+  color: #0B1328;
+  border: 2px solid #B8912F;
   border-radius: 24px;
   padding: 1.35rem 1.25rem;
   overflow-wrap: break-word;
@@ -84,7 +84,7 @@ main {
 
 .kind-list h3,
 .card h3 {
-  color: #3A2257;
+  color: #14213D;
   margin: 0 0 0.3rem;
   font-size: 1.35rem;
 }
@@ -92,7 +92,7 @@ main {
 .kind-list p,
 .card p {
   margin: 0;
-  color: #1B0B2E;
+  color: #0B1328;
 }
 
 .card svg {
@@ -100,14 +100,14 @@ main {
 }
 
 .soon {
-  background: #E8C658;
-  color: #1B0B2E;
+  background: #B8912F;
+  color: #0B1328;
   border-radius: 24px;
   padding: 1.75rem 1.5rem;
 }
 
 .soon h2 {
-  color: #1B0B2E;
+  color: #0B1328;
   margin-bottom: 0.5rem;
 }
 

@@ -258,3 +258,409 @@ footer .site-pages a:focus-visible {
 footer .site-pages a[aria-current="page"] {
   font-weight: 700;
 }
+
+/* Clinic 51 imperial layer. Palette and type follow Kojima's tokens and style board.
+   Ornaments are his SVGs in /ornaments. Gold is flat ink #B8912F: no gradient, glow or foil.
+   Fonts: Cinzel and Cormorant Garamond, SIL OFL 1.1, self-hosted. */
+
+@font-face {
+  font-family: Cinzel;
+  src: url("/fonts/cinzel-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2010-2027, U+2018-201F;
+}
+@font-face {
+  font-family: Cinzel;
+  src: url("/fonts/cinzel-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2010-2027, U+2018-201F;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("/fonts/cormorant-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2010-2027, U+2018-201F;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("/fonts/cormorant-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2010-2027, U+2018-201F;
+}
+
+:root {
+  --imp-navy: #14213D;
+  --imp-navy-deep: #0B1328;
+  --imp-oxblood: #6B1E2A;
+  --imp-ivory: #F4ECD8;
+  --imp-parchment: #E9DDBF;
+  --imp-gold: #B8912F;
+  --imp-gold-light: #D4AF55;
+  --imp-gold-ink: #7A5C12;
+  --imp-ink: #2B2118;
+}
+
+body {
+  font-family: "Cormorant Garamond", Garamond, Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  background-color: var(--imp-navy-deep);
+  background-image: url("/ornaments/starfield.svg");
+  background-repeat: repeat;
+  color: var(--imp-ivory);
+  border-top: 1.5px solid var(--imp-gold);
+}
+
+a { color: var(--imp-gold-light); }
+
+a:focus-visible,
+.skip:focus,
+.skip:focus-visible {
+  outline: 3px solid var(--imp-gold-light);
+  outline-offset: 2px;
+}
+
+.skip {
+  background: var(--imp-gold);
+  color: var(--imp-navy);
+}
+
+h1, h2, h3 {
+  font-family: Cinzel, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--imp-gold-light);
+  line-height: 1.15;
+}
+
+h1 { letter-spacing: 0.1em; font-size: 2.747rem; }
+h2 { font-size: 2.197rem; }
+h3 { letter-spacing: 0.12em; font-size: 1.758rem; }
+
+.brand span {
+  font-family: Cinzel, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  color: var(--imp-ivory);
+}
+
+header.site {
+  background: var(--imp-navy);
+  border-bottom: 1.5px solid var(--imp-gold);
+}
+
+header.site .wrap {
+  padding-top: 1.35rem;
+  padding-bottom: 1.35rem;
+}
+
+nav a { color: var(--imp-ivory); }
+nav a:hover,
+nav a:focus-visible { color: var(--imp-gold-light); }
+
+section {
+  padding: 3.25rem 0;
+  border-bottom: 1.5px solid var(--imp-gold);
+}
+
+.hero { padding: 4rem 0 3.5rem; }
+
+.hero h1 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 1rem;
+  max-width: none;
+}
+
+/* Laurel divider under literary H1s */
+body:not(.imp-calm) .hero h1::after {
+  content: "";
+  display: block;
+  width: min(100%, 36.5rem);
+  height: 2.4rem;
+  margin: 1rem 0 0;
+  background: url("/ornaments/divider-laurel.svg") no-repeat left center / contain;
+}
+
+.lead { font-size: 1.406rem; max-width: 66ch; }
+
+.status {
+  color: var(--imp-gold-light);
+  border-left: 3px solid var(--imp-gold);
+}
+
+.card,
+.steps li {
+  background: var(--imp-navy);
+  border: 1.5px solid var(--imp-gold);
+  border-radius: 2px;
+  padding: 1.7rem 1.45rem;
+  position: relative;
+}
+
+/* His corner flourish, mirrored with CSS as his kit directs. */
+body:not(.imp-calm) .card::before,
+body:not(.imp-calm) .card::after {
+  content: "";
+  position: absolute;
+  width: 2.2rem;
+  height: 2.2rem;
+  background: url("/ornaments/corner-flourish.svg") no-repeat center / contain;
+  pointer-events: none;
+}
+body:not(.imp-calm) .card::before { top: 0.15rem; left: 0.15rem; }
+body:not(.imp-calm) .card::after { top: 0.15rem; right: 0.15rem; transform: scaleX(-1); }
+
+.booking {
+  background: var(--imp-navy);
+  color: var(--imp-ivory);
+  border: 1.5px solid var(--imp-gold);
+}
+.booking h2 { color: var(--imp-gold-light); }
+
+.note { color: var(--imp-parchment); }
+
+footer {
+  background: var(--imp-navy-deep);
+  color: var(--imp-parchment);
+  padding: 2.5rem 0 3.25rem;
+  position: relative;
+}
+
+footer .site-pages a { color: var(--imp-gold-light); }
+
+/* Filigree above the footer on literary pages */
+body:not(.imp-calm) footer .wrap::before {
+  content: "";
+  display: block;
+  width: min(100%, 36rem);
+  height: 3.5rem;
+  margin: 0 0 1.5rem;
+  background: url("/ornaments/filigree.svg") no-repeat left center / contain;
+}
+
+.imp-footer-marks {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin: 1.1rem 0 0;
+}
+.imp-mark {
+  width: 1.75rem;
+  height: auto;
+}
+
+.imp-crest,
+.imp-ufo-crest,
+.imp-seal,
+.imp-monogram,
+.imp-columns {
+  display: block;
+}
+
+.imp-crest {
+  width: 8.5rem;
+  height: auto;
+  margin: 0 auto 1.5rem;
+}
+
+.imp-ufo-crest {
+  width: 6.5rem;
+  height: auto;
+  margin: 0 auto 1.25rem;
+}
+
+.imp-monogram {
+  width: 3.25rem;
+  height: auto;
+  margin: 1rem 0 0;
+}
+
+.imp-seal {
+  width: 4.5rem;
+  height: auto;
+  margin: 1rem 0 0;
+}
+
+.imp-motto {
+  max-width: 40rem;
+  margin: 0 0 1.25rem;
+  font-style: italic;
+  font-size: 1.125rem;
+  color: var(--imp-ivory);
+}
+
+.imp-motto i {
+  display: block;
+  font-style: italic;
+  color: var(--imp-gold-light);
+  margin-bottom: 0.25rem;
+}
+
+.imp-motto-src {
+  display: block;
+  margin-top: 0.35rem;
+  font-style: normal;
+  font-size: 0.95rem;
+  color: var(--imp-parchment);
+}
+
+.dossier-label {
+  display: inline-block;
+  margin: 0 0 1.25rem;
+  padding: 0.45rem 0.9rem;
+  border: 1.5px solid var(--imp-gold);
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--imp-gold-light);
+}
+
+/* Side columns on the home hero; hidden on phones */
+.hero-imperial {
+  position: relative;
+}
+.hero-imperial .wrap {
+  position: relative;
+}
+@media (min-width: 900px) {
+  .hero-imperial .wrap {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+  .hero-imperial .wrap::before,
+  .hero-imperial .wrap::after {
+    content: "";
+    position: absolute;
+    top: 1rem;
+    width: 3.2rem;
+    height: 14rem;
+    background: url("/ornaments/column.svg") no-repeat center / contain;
+    pointer-events: none;
+  }
+  .hero-imperial .wrap::before { left: 0; }
+  .hero-imperial .wrap::after { right: 0; }
+}
+
+/* Calm mode: /gamut and health pages. Ivory ground, navy headings, plain body.
+   No ornaments, no starfield, no motion. No gold body text on ivory. */
+body.imp-calm {
+  background-color: var(--imp-ivory);
+  background-image: none;
+  color: var(--imp-ink);
+  border-top-color: var(--imp-gold);
+}
+
+body.imp-calm main p,
+body.imp-calm main li,
+body.imp-calm main .lead,
+body.imp-calm main .instruction,
+body.imp-calm main .status,
+body.imp-calm main .note {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  letter-spacing: 0;
+  color: var(--imp-ink);
+}
+
+body.imp-calm h1,
+body.imp-calm h2,
+body.imp-calm h3 {
+  font-family: Cinzel, "Times New Roman", serif;
+  color: var(--imp-navy);
+  letter-spacing: 0.06em;
+}
+
+body.imp-calm a { color: var(--imp-oxblood); }
+
+/* Navy panels and buttons on calm pages need ivory text, not body ink or oxblood links. */
+body.imp-calm .soon,
+body.imp-calm .soon p,
+body.imp-calm .soon h2,
+body.imp-calm .soon a,
+body.imp-calm .proto-link,
+body.imp-calm .proto-link:hover,
+body.imp-calm .proto-link:focus-visible,
+body.imp-calm .btn-back,
+body.imp-calm .btn-back span,
+body.imp-calm .btn-action,
+body.imp-calm .btn-action span {
+  color: var(--imp-ivory);
+}
+
+body.imp-calm .card,
+body.imp-calm .steps li {
+  background: var(--imp-parchment);
+  border: 1.5px solid var(--imp-navy);
+  color: var(--imp-ink);
+}
+
+body.imp-calm .imp-footer-marks { display: none; }
+
+body.imp-calm .card::before,
+body.imp-calm .card::after,
+body.imp-calm .hero h1::after,
+body.imp-calm footer .wrap::before,
+body.imp-calm footer .wrap::after {
+  content: none;
+  display: none;
+  background: none;
+}
+
+body.imp-calm .disclaimer .notice,
+body.imp-calm .disclaimer .notice p,
+body.imp-calm .hero .notice,
+body.imp-calm .hero .notice p,
+body.imp-calm .proto-note,
+body.imp-calm .proto-note p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--imp-ink);
+}
+body.imp-calm footer,
+body.imp-calm footer p,
+body.imp-calm footer .note,
+body.imp-calm footer li {
+  color: var(--imp-parchment);
+}
+
+/* Header and footer stay imperial (navy) even on calm pages. */
+body.imp-calm header.site,
+body.imp-calm footer {
+  background: var(--imp-navy);
+  color: var(--imp-parchment);
+}
+body.imp-calm header.site .brand span,
+body.imp-calm header.site nav a { color: var(--imp-ivory); }
+body.imp-calm header.site nav a:hover,
+body.imp-calm header.site nav a:focus-visible,
+body.imp-calm footer .site-pages a { color: var(--imp-gold-light); }
+
+*,
+*::before,
+*::after { animation: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 389px) {
+  h1 { font-size: 2.2rem; }
+}
+@media (min-width: 700px) {
+  h1 { font-size: 3.433rem; }
+}

@@ -1,0 +1,73 @@
+/* Clinic 51 Imperial design tokens. Original, CC0.
+   Fonts: Cinzel and Cormorant Garamond, SIL Open Font License 1.1 (see fonts/OFL-*.txt).
+   Gold is flat ink: never use gradients, glow, text-shadow, filters or foil effects.
+   Contrast (WCAG): gold #B8912F on navy 5.4:1; ivory on navy 13.6:1; ivory on oxblood 9.7:1;
+   navy on gold 5.4:1; gold-ink #7A5C12 on ivory 5.3:1.
+   Do NOT set body text in gold on ivory (2.5:1) or gold on oxblood (3.9:1, large display only). */
+
+@font-face { font-family: "Cinzel"; src: url("fonts/Cinzel-wght.ttf") format("truetype");
+  font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond-wght.ttf") format("truetype");
+  font-weight: 300 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond-Italic-wght.ttf") format("truetype");
+  font-weight: 300 700; font-style: italic; font-display: swap; }
+
+:root {
+  /* Palette */
+  --imp-navy:        #14213D;  /* deep navy: main dark ground */
+  --imp-navy-deep:   #0B1328;  /* night: starfield ground, footer */
+  --imp-oxblood:     #6B1E2A;  /* burgundy / oxblood: seals, bands, accents */
+  --imp-oxblood-deep:#4A1420;
+  --imp-ivory:       #F4ECD8;  /* parchment: light ground and text on dark */
+  --imp-parchment:   #E9DDBF;  /* cards on ivory */
+  --imp-gold:        #B8912F;  /* flat gold ink: rules, ornaments, display text on navy */
+  --imp-gold-light:  #D4AF55;  /* gold text on navy where more pop is needed (7.6:1) */
+  --imp-gold-ink:    #7A5C12;  /* gold-toned text on ivory (5.3:1) */
+  --imp-ink:         #2B2118;  /* body text on ivory (13.4:1) */
+
+  /* Semantic */
+  --imp-bg: var(--imp-ivory);
+  --imp-text: var(--imp-ink);
+  --imp-heading: var(--imp-navy);
+  --imp-accent: var(--imp-oxblood);
+  --imp-rule: var(--imp-gold);
+  --imp-link: var(--imp-oxblood);
+  --imp-bg-dark: var(--imp-navy);
+  --imp-text-on-dark: var(--imp-ivory);
+  --imp-heading-on-dark: var(--imp-gold-light);
+
+  /* Fonts */
+  --imp-font-display: "Cinzel", "Trajan Pro", "Times New Roman", serif;
+  --imp-font-body: "Cormorant Garamond", "Garamond", "Georgia", "Times New Roman", serif;
+  --imp-font-plain: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; /* /gamut and health body text */
+
+  /* Type scale: modular, ratio 1.25 (major third), base 1.125rem body (Cormorant runs small) */
+  --imp-step--1: 0.95rem;   /* small print, captions, footer */
+  --imp-step-0:  1.125rem;  /* body (18px) */
+  --imp-step-1:  1.406rem;  /* lead / intro */
+  --imp-step-2:  1.758rem;  /* h3 */
+  --imp-step-3:  2.197rem;  /* h2 */
+  --imp-step-4:  2.747rem;  /* h1 on phone */
+  --imp-step-5:  3.433rem;  /* h1 on desktop */
+  --imp-step-6:  4.292rem;  /* hero title, desktop only */
+  --imp-leading-body: 1.6;
+  --imp-leading-display: 1.15;
+  --imp-tracking-display: 0.08em; /* Cinzel caps: letter-spaced */
+  --imp-measure: 66ch;
+
+  /* Lines and space */
+  --imp-rule-thin: 1.5px;
+  --imp-rule-bold: 3px;
+  --imp-radius: 2px;
+  --imp-space-1: 0.5rem; --imp-space-2: 1rem; --imp-space-3: 1.5rem;
+  --imp-space-4: 2.5rem; --imp-space-5: 4rem;  --imp-space-6: 6rem;
+}
+
+/* Calm mode for /gamut and the health pages: no ornament, no motion, plain body text. */
+.imp-calm {
+  --imp-bg: var(--imp-ivory);
+  --imp-text: var(--imp-ink);
+  --imp-font-body: var(--imp-font-plain);
+}
+.imp-calm .imp-ornament, .imp-calm .imp-starfield { display: none; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
