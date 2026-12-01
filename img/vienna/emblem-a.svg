@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Invented gold emblem for University 51: original line motif in a double ring. No letters.</title>
+  <!-- Clinic 51 Imperial ornament. Original artwork, CC0. Flat ink, no gradients or filters. Code-drawn ornament. -->
+  <g fill="none" stroke="#B8912F" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="118" stroke-width="3"/>
+    <circle cx="128" cy="128" r="105" stroke-width="1.6"/>
+  </g>
+  <path fill="#B8912F" d="M128.00,9.30L129.61,14.29L134.85,14.28L130.60,17.35L132.23,22.32L128.00,19.24L123.77,22.32L125.40,17.35L121.15,14.28L126.39,14.29Z"/>
+  <g fill="#B8912F">
+    <circle cx="239.5" cy="128" r="3.2"/>
+    <circle cx="16.5" cy="128" r="3.2"/>
+    <circle cx="128" cy="239.5" r="3.2"/>
+  </g>
+  <path fill="#B8912F" d="M128.00,66.00L132.70,79.53L147.02,79.82L135.61,88.47L139.76,102.18L128.00,94.00L116.24,102.18L120.39,88.47L108.98,79.82L123.30,79.53Z"/>
+  <g fill="none" stroke="#B8912F" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M126 128 L74 120 L64 186 L126 186 Z"/>
+    <path d="M130 128 L182 120 L192 186 L130 186 Z"/>
+    <path d="M128 128 V186" stroke-width="2"/>
+  </g>
+  <g fill="none" stroke="#B8912F" stroke-width="1.6" stroke-linecap="round">
+    <path d="M122 140 L80 136"/><path d="M120 150 L78 146"/><path d="M118 160 L77 156"/><path d="M116 170 L75 166"/>
+    <path d="M134 140 L176 136"/><path d="M136 150 L178 146"/><path d="M138 160 L179 156"/><path d="M140 170 L181 166"/>
+  </g>
+</svg>

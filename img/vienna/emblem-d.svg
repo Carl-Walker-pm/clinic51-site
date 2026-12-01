@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Invented gold emblem for Digital Worlds: original line motif in a double ring. No letters.</title>
+  <!-- Clinic 51 Imperial ornament. Original artwork, CC0. Flat ink, no gradients or filters. Code-drawn ornament. -->
+  <g fill="none" stroke="#B8912F" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="118" stroke-width="3"/>
+    <circle cx="128" cy="128" r="105" stroke-width="1.6"/>
+  </g>
+  <path fill="#B8912F" d="M128.00,9.30L129.61,14.29L134.85,14.28L130.60,17.35L132.23,22.32L128.00,19.24L123.77,22.32L125.40,17.35L121.15,14.28L126.39,14.29Z"/>
+  <g fill="#B8912F">
+    <circle cx="239.5" cy="128" r="3.2"/>
+    <circle cx="16.5" cy="128" r="3.2"/>
+    <circle cx="128" cy="239.5" r="3.2"/>
+  </g>
+  <g fill="none" stroke="#B8912F" stroke-linejoin="miter" stroke-linecap="square">
+    <path d="M66.00 66.00L190.00 66.00L190.00 190.00L66.00 190.00Z" stroke-width="2.4"/>
+    <path d="M128.00 57.29L198.71 128.00L128.00 198.71L57.29 128.00Z" stroke-width="1.8"/>
+    <path d="M92.00 92.00L164.00 92.00L164.00 164.00L92.00 164.00Z" stroke-width="2"/>
+    <path d="M128.00 91.23L164.77 128.00L128.00 164.77L91.23 128.00Z" stroke-width="1.6"/>
+    <g stroke-width="1.6">
+      <path d="M118.67 100.00 V156.00"/><path d="M100.00 118.67 H156.00"/><path d="M137.33 100.00 V156.00"/><path d="M100.00 137.33 H156.00"/>
+    </g>
+  </g>
+  <path fill="#B8912F" d="M120.00 120.00L136.00 120.00L136.00 136.00L120.00 136.00Z"/>
+</svg>

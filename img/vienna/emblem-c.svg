@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Invented gold emblem for AI and Intelligence: original line motif in a double ring. No letters.</title>
+  <!-- Clinic 51 Imperial ornament. Original artwork, CC0. Flat ink, no gradients or filters. Code-drawn ornament. -->
+  <g fill="none" stroke="#B8912F" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="118" stroke-width="3"/>
+    <circle cx="128" cy="128" r="105" stroke-width="1.6"/>
+  </g>
+  <path fill="#B8912F" d="M128.00,9.30L129.61,14.29L134.85,14.28L130.60,17.35L132.23,22.32L128.00,19.24L123.77,22.32L125.40,17.35L121.15,14.28L126.39,14.29Z"/>
+  <g fill="#B8912F">
+    <circle cx="239.5" cy="128" r="3.2"/>
+    <circle cx="16.5" cy="128" r="3.2"/>
+    <circle cx="128" cy="239.5" r="3.2"/>
+  </g>
+  <g fill="none" stroke="#B8912F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="128.00" y1="122.00" x2="128.00" y2="84.00"/>
+    <line x1="128.00" y1="122.00" x2="164.14" y2="110.26"/>
+    <line x1="128.00" y1="122.00" x2="150.34" y2="152.74"/>
+    <line x1="128.00" y1="122.00" x2="105.66" y2="152.74"/>
+    <line x1="128.00" y1="122.00" x2="91.86" y2="110.26"/>
+    <line x1="128.00" y1="84.00" x2="164.14" y2="110.26"/>
+    <line x1="164.14" y1="110.26" x2="150.34" y2="152.74"/>
+    <line x1="150.34" y1="152.74" x2="105.66" y2="152.74"/>
+    <line x1="105.66" y1="152.74" x2="91.86" y2="110.26"/>
+    <line x1="91.86" y1="110.26" x2="128.00" y2="84.00"/>
+    <line x1="164.14" y1="110.26" x2="186.14" y2="118.26"/>
+    <line x1="105.66" y1="152.74" x2="87.66" y2="166.74"/>
+    <path d="M86 186 L178 78" stroke-width="2.4"/>
+  </g>
+  <g fill="#B8912F">
+    <circle cx="128.00" cy="122.00" r="5"/>
+    <circle cx="128.00" cy="84.00" r="4"/>
+    <circle cx="164.14" cy="110.26" r="4"/>
+    <circle cx="150.34" cy="152.74" r="4"/>
+    <circle cx="105.66" cy="152.74" r="4"/>
+    <circle cx="91.86" cy="110.26" r="4"/>
+    <circle cx="186.14" cy="118.26" r="4"/>
+    <circle cx="87.66" cy="166.74" r="4"/>
+    <circle cx="86" cy="186" r="6.5"/>
+    <circle cx="178" cy="78" r="3.2"/>
+  </g>
+</svg>

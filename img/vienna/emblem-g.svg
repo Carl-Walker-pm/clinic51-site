@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Invented gold emblem for Energy and Environment: original line motif in a double ring. No letters.</title>
+  <!-- Clinic 51 Imperial ornament. Original artwork, CC0. Flat ink, no gradients or filters. Code-drawn ornament. -->
+  <g fill="none" stroke="#B8912F" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="118" stroke-width="3"/>
+    <circle cx="128" cy="128" r="105" stroke-width="1.6"/>
+  </g>
+  <path fill="#B8912F" d="M128.00,9.30L129.61,14.29L134.85,14.28L130.60,17.35L132.23,22.32L128.00,19.24L123.77,22.32L125.40,17.35L121.15,14.28L126.39,14.29Z"/>
+  <g fill="#B8912F">
+    <circle cx="239.5" cy="128" r="3.2"/>
+    <circle cx="16.5" cy="128" r="3.2"/>
+    <circle cx="128" cy="239.5" r="3.2"/>
+  </g>
+  <g fill="#B8912F">
+    <circle cx="128" cy="100" r="18" fill="none" stroke="#B8912F" stroke-width="2.2"/>
+    <path d="M131.20,77.00L128.00,66.00L124.80,77.00ZM141.58,81.28L142.50,74.89L137.42,78.88ZM149.52,91.27L157.44,83.00L146.32,85.73ZM151.00,102.40L157.00,100.00L151.00,97.60ZM146.32,114.27L157.44,117.00L149.52,108.73ZM137.42,121.12L142.50,125.11L141.58,118.72ZM124.80,123.00L128.00,134.00L131.20,123.00ZM114.42,118.72L113.50,125.11L118.58,121.12ZM106.48,108.73L98.56,117.00L109.68,114.27ZM105.00,97.60L99.00,100.00L105.00,102.40ZM109.68,85.73L98.56,83.00L106.48,91.27ZM118.58,78.88L113.50,74.89L114.42,81.28Z"/>
+  </g>
+  <g fill="none" stroke="#B8912F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M128 126 C128 126 108 150 118 176 C124 168 128 160 128 160 C128 160 132 168 138 176 C148 150 128 126 128 126 Z"/>
+    <path d="M128 132 V170" stroke-width="1.6"/>
+    <path d="M70 196 C88 184 106 184 128 196 C150 208 168 208 186 196"/>
+    <path d="M70 208 C88 196 106 196 128 208 C150 220 168 220 186 208"/>
+  </g>
+</svg>

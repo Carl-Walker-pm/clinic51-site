@@ -1373,7 +1373,12 @@
         "/map/",
         "Site map"
       ]
-    ]
+    ],
+    "banner": {
+      "slug": "vienna",
+      "alt": "Engraved illustration of an invented grand observatory hall with stone columns, a night sky and faint orbit lines in the dome, a distant horizon, and an orrery on the floor. Illustration: AI-generated.",
+      "footer_alt": "Engraved illustration of a dark invented observatory hall, with column bases, a night sky and faint orbit lines, and a distant arched doorway. Illustration: AI-generated."
+    }
   },
   "/vienna/map/": {
     "crumbs": [
@@ -1412,6 +1417,11 @@
         "/map/",
         "Site map"
       ]
-    ]
+    ],
+    "banner": {
+      "slug": "map",
+      "alt": "Engraved illustration of an open atlas showing a wordless house plan, a star-shaped compass, an inkwell, and drawing compasses.",
+      "footer_alt": "Engraved illustration of a dark invented observatory hall, with column bases, a night sky and faint orbit lines, and a distant arched doorway. Illustration: AI-generated."
+    }
   }
 }

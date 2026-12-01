@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Invented gold emblem for Governance and Continuity: original line motif in a double ring. No letters.</title>
+  <!-- Clinic 51 Imperial ornament. Original artwork, CC0. Flat ink, no gradients or filters. Code-drawn ornament. -->
+  <g fill="none" stroke="#B8912F" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="118" stroke-width="3"/>
+    <circle cx="128" cy="128" r="105" stroke-width="1.6"/>
+  </g>
+  <path fill="#B8912F" d="M128.00,9.30L129.61,14.29L134.85,14.28L130.60,17.35L132.23,22.32L128.00,19.24L123.77,22.32L125.40,17.35L121.15,14.28L126.39,14.29Z"/>
+  <g fill="#B8912F">
+    <circle cx="239.5" cy="128" r="3.2"/>
+    <circle cx="16.5" cy="128" r="3.2"/>
+    <circle cx="128" cy="239.5" r="3.2"/>
+  </g>
+  <g fill="none" stroke="#B8912F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M76 86 H124"/>
+    <path d="M80 86 V94 H120 V86"/>
+    <path d="M84 94 C84 104 92 108 92 108 H108 C108 108 116 104 116 94"/>
+    <path d="M92 108 V178"/>
+    <path d="M108 108 V178"/>
+    <path d="M96 108 V178 M104 108 V178" stroke-width="1.6"/>
+    <path d="M88 178 H112 V184 H88 Z"/>
+    <path d="M80 184 H120 V190 H80 Z"/>
+    <path d="M72 190 H128 V196 H72 Z"/>
+    <path d="M84 96 a7 7 0 1 0 7 7"/>
+    <path d="M116 96 a7 7 0 1 1 -7 7"/>
+  </g>
+  <g fill="none" stroke="#B8912F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M148 100 H188"/>
+    <path d="M152 100 V106 H184 V100"/>
+    <path d="M152 106 L164 136 L152 166"/>
+    <path d="M184 106 L172 136 L184 166"/>
+    <path d="M152 166 V172 H184 V166"/>
+    <path d="M148 172 H188"/>
+    <path d="M164 106 V130 M172 106 V130" stroke-width="1.6"/>
+  </g>
+  <path fill="#B8912F" d="M158 154 L168 136 L178 154 Q168 162 158 154 Z"/>
+</svg>

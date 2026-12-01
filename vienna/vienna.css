@@ -292,3 +292,9 @@
 .vienna-map-chart { margin: 2rem auto; max-width: 38rem; }
 .vienna-map-chart .vienna-svg { display: block; width: 100%; height: auto; }
 .vienna-map-chart figcaption { margin: 0.75rem 0 0; font-size: 0.95rem; text-align: center; }
+
+/* Timeline and domain emblems (drawn ornaments; no AI caption) */
+.vienna-timeline { margin: 1.75rem auto 2rem; max-width: 44rem; padding: 0; }
+.vienna-timeline picture, .vienna-timeline img { display: block; width: 100%; height: auto; }
+.vienna-emblem { margin: 0 0 0.85rem; padding: 0; }
+.vienna-emblem img { display: block; width: 96px; height: 96px; }

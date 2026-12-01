@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Invented gold emblem for Civilization and Infrastructure: original line motif in a double ring. No letters.</title>
+  <!-- Clinic 51 Imperial ornament. Original artwork, CC0. Flat ink, no gradients or filters. Code-drawn ornament. -->
+  <g fill="none" stroke="#B8912F" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="118" stroke-width="3"/>
+    <circle cx="128" cy="128" r="105" stroke-width="1.6"/>
+  </g>
+  <path fill="#B8912F" d="M128.00,9.30L129.61,14.29L134.85,14.28L130.60,17.35L132.23,22.32L128.00,19.24L123.77,22.32L125.40,17.35L121.15,14.28L126.39,14.29Z"/>
+  <g fill="#B8912F">
+    <circle cx="239.5" cy="128" r="3.2"/>
+    <circle cx="16.5" cy="128" r="3.2"/>
+    <circle cx="128" cy="239.5" r="3.2"/>
+  </g>
+  <g fill="none" stroke="#B8912F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 176 H86 M170 176 H208" stroke-width="2.4"/>
+    <path d="M70 176 V150"/>
+    <path d="M186 176 V150"/>
+    <path d="M70 150 Q128 86 186 150" stroke-width="2.4"/>
+    <path d="M82 150 Q128 104 174 150" stroke-width="1.6"/>
+    <path d="M58 128 H198" stroke-width="2.4"/>
+    <path d="M70 118 H186" stroke-width="1.8"/>
+    <path d="M70 128 V118"/><path d="M98 128 V118"/><path d="M128 128 V118"/><path d="M158 128 V118"/><path d="M186 128 V118"/>
+    <path d="M100 200 L114 150"/>
+    <path d="M156 200 L142 150"/>
+    <path d="M100 200 H156" stroke-width="1.8"/>
+  </g>
+</svg>
