@@ -93,7 +93,15 @@ nav a:focus-visible {
   text-decoration: underline;
 }
 
-h1, h2, h3 {
+h1, h2, .card h3,
+.steps li h3 {
+  letter-spacing: 0.03em;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  min-height: 2.7em;
+}
+
+h3 {
   font-family: Georgia, "Times New Roman", serif;
   color: #E8C658;
   line-height: 1.2;
@@ -259,9 +267,10 @@ footer .site-pages a[aria-current="page"] {
   font-weight: 700;
 }
 
-/* Clinic 51 imperial layer. Palette and type follow Kojima's tokens and style board.
-   Ornaments are his SVGs in /ornaments. Gold is flat ink #B8912F: no gradient, glow or foil.
-   Fonts: Cinzel and Cormorant Garamond, SIL OFL 1.1, self-hosted. */
+/* Clinic 51 imperial layer, layout v2.
+   Palette and ornaments follow Kojima's kit. Gold is flat ink, no glow or foil.
+   Body: EB Garamond (SIL OFL 1.1, self-hosted). Display caps: Cinzel (OFL).
+   The page is unhurried: a faint starfield, a wide centered measure, soft contrast that still meets WCAG AA. */
 
 @font-face {
   font-family: Cinzel;
@@ -280,18 +289,42 @@ footer .site-pages a[aria-current="page"] {
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2010-2027, U+2018-201F;
 }
 @font-face {
-  font-family: "Cormorant Garamond";
-  src: url("/fonts/cormorant-400.woff2") format("woff2");
+  font-family: "EB Garamond";
+  src: url("/fonts/ebg-400.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2010-2027, U+2018-201F;
 }
 @font-face {
-  font-family: "Cormorant Garamond";
-  src: url("/fonts/cormorant-600.woff2") format("woff2");
+  font-family: "EB Garamond";
+  src: url("/fonts/ebg-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2010-2027, U+2018-201F;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("/fonts/ebg-600.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2010-2027, U+2018-201F;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("/fonts/ebg-400i.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2010-2027, U+2018-201F;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("/fonts/ebg-500i.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
   font-display: swap;
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2010-2027, U+2018-201F;
 }
@@ -306,17 +339,32 @@ footer .site-pages a[aria-current="page"] {
   --imp-gold-light: #D4AF55;
   --imp-gold-ink: #7A5C12;
   --imp-ink: #2B2118;
+  --imp-text: #D9CDB0;
+  --imp-measure: 68ch;
+  --imp-wrap: 72rem;
+}
+
+.wrap {
+  max-width: var(--imp-wrap);
+  margin: 0 auto;
+  padding-left: clamp(1.25rem, 4vw, 2.5rem);
+  padding-right: clamp(1.25rem, 4vw, 2.5rem);
 }
 
 body {
-  font-family: "Cormorant Garamond", Garamond, Georgia, "Times New Roman", serif;
-  font-size: 1.125rem;
-  line-height: 1.6;
+  font-family: "EB Garamond", Garamond, "Times New Roman", serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.7;
   background-color: var(--imp-navy-deep);
-  background-image: url("/ornaments/starfield.svg");
-  background-repeat: repeat;
-  color: var(--imp-ivory);
-  border-top: 1.5px solid var(--imp-gold);
+  background-image:
+    linear-gradient(rgba(11, 19, 40, 0.84), rgba(11, 19, 40, 0.84)),
+    url("/ornaments/starfield.svg");
+  background-repeat: no-repeat, repeat;
+  background-size: auto, 960px 960px;
+  background-attachment: scroll;
+  color: var(--imp-text);
+  border-top: 1px solid var(--imp-gold);
 }
 
 a { color: var(--imp-gold-light); }
@@ -325,235 +373,395 @@ a:focus-visible,
 .skip:focus,
 .skip:focus-visible {
   outline: 3px solid var(--imp-gold-light);
-  outline-offset: 2px;
+  outline-offset: 3px;
 }
 
 .skip {
   background: var(--imp-gold);
-  color: var(--imp-navy);
+  color: var(--imp-navy-deep);
 }
 
-h1, h2, h3 {
+h1, h2 {
   font-family: Cinzel, "Times New Roman", serif;
   font-weight: 400;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   color: var(--imp-gold-light);
-  line-height: 1.15;
+  line-height: 1.2;
+  text-wrap: balance;
 }
 
-h1 { letter-spacing: 0.1em; font-size: 2.747rem; }
-h2 { font-size: 2.197rem; }
-h3 { letter-spacing: 0.12em; font-size: 1.758rem; }
+h3 {
+  font-family: Cinzel, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--imp-gold-light);
+  line-height: 1.25;
+  font-size: 1.35rem;
+  margin: 0 0 0.7rem;
+}
+
+h1 { font-size: clamp(2.1rem, 4vw, 3.15rem); letter-spacing: 0.07em; margin: 0 0 1.25rem; }
+h2 { font-size: clamp(1.45rem, 2.4vw, 1.95rem); margin: 0 0 1.5rem; }
 
 .brand span {
   font-family: Cinzel, "Times New Roman", serif;
   font-weight: 400;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.14em;
   color: var(--imp-ivory);
 }
 
 header.site {
   background: var(--imp-navy);
-  border-bottom: 1.5px solid var(--imp-gold);
+  border-bottom: 1px solid var(--imp-gold);
 }
 
 header.site .wrap {
-  padding-top: 1.35rem;
-  padding-bottom: 1.35rem;
+  padding-top: 1.15rem;
+  padding-bottom: 1.15rem;
+  align-items: center;
 }
 
 nav a { color: var(--imp-ivory); }
 nav a:hover,
 nav a:focus-visible { color: var(--imp-gold-light); }
 
-section {
-  padding: 3.25rem 0;
-  border-bottom: 1.5px solid var(--imp-gold);
+@media (max-width: 699px) {
+  header.site .wrap {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+  header.site nav { width: 100%; }
+  header.site nav ul {
+    gap: 0.7rem 1.2rem;
+  }
 }
 
-.hero { padding: 4rem 0 3.5rem; }
+section {
+  padding: 4.5rem 0;
+  border-bottom: 1px solid rgba(184, 145, 47, 0.35);
+}
+
+.hero { padding: 5.25rem 0 4.75rem; }
 
 .hero h1 {
   border-bottom: none;
   padding-bottom: 0;
-  margin-bottom: 1rem;
   max-width: none;
 }
 
-/* Laurel divider under literary H1s */
 body:not(.imp-calm) .hero h1::after {
   content: "";
   display: block;
-  width: min(100%, 36.5rem);
-  height: 2.4rem;
-  margin: 1rem 0 0;
-  background: url("/ornaments/divider-laurel.svg") no-repeat left center / contain;
+  width: min(100%, 22rem);
+  height: 2.2rem;
+  margin: 1.15rem auto 0;
+  background: url("/ornaments/divider-laurel.svg") no-repeat center / contain;
 }
 
-.lead { font-size: 1.406rem; max-width: 66ch; }
+.lead {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.7;
+  max-width: var(--imp-measure);
+}
+
+main p,
+.guide-body p,
+.character-copy p {
+  max-width: var(--imp-measure);
+}
+
+.card p,
+.steps li p,
+.booking p,
+.notice p,
+.fiction-note,
+.fiction-label {
+  max-width: none;
+}
 
 .status {
   color: var(--imp-gold-light);
-  border-left: 3px solid var(--imp-gold);
+  border-left: none;
+  letter-spacing: 0.08em;
+  font-family: Cinzel, "Times New Roman", serif;
+  font-size: 0.95rem;
 }
+
+.sc {
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+}
+
+/* Small-caps leads are used instead of drop caps, so names are not split. */
 
 .card,
 .steps li {
   background: var(--imp-navy);
-  border: 1.5px solid var(--imp-gold);
+  border: 1px solid var(--imp-gold);
   border-radius: 2px;
-  padding: 1.7rem 1.45rem;
+  padding: 2rem 1.7rem 1.85rem;
   position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
 }
 
-/* His corner flourish, mirrored with CSS as his kit directs. */
+.card svg,
+.steps li svg,
+.card > svg {
+  display: block;
+  width: 48px;
+  height: 48px;
+  margin: 0 0 1.15rem;
+  flex: 0 0 auto;
+}
+
+.cards,
+.steps {
+  display: grid;
+  gap: 1.75rem;
+  align-items: stretch;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cards { grid-template-columns: 1fr; }
+
+@media (min-width: 700px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .cards li:last-child {
+    grid-column: auto;
+    width: auto;
+    max-width: none;
+    justify-self: stretch;
+  }
+}
+
+@media (min-width: 1100px) {
+  .cards { grid-template-columns: repeat(6, 1fr); gap: 1.75rem; }
+  .cards > .card,
+  .cards > li {
+    grid-column: span 2;
+  }
+  /* Center a leftover pair in a five-card set */
+  .cards > .card:nth-child(4):nth-last-child(2),
+  .cards > li:nth-child(4):nth-last-child(2) {
+    grid-column: 2 / span 2;
+  }
+  .cards > .card:nth-child(5):last-child,
+  .cards > li:nth-child(5):last-child {
+    grid-column: 4 / span 2;
+  }
+}
+
+/* Four corners from Kojima's flourish, mirrored in CSS only. */
 body:not(.imp-calm) .card::before,
 body:not(.imp-calm) .card::after {
   content: "";
   position: absolute;
-  width: 2.2rem;
-  height: 2.2rem;
+  width: 1.85rem;
+  height: 1.85rem;
   background: url("/ornaments/corner-flourish.svg") no-repeat center / contain;
   pointer-events: none;
+  opacity: 0.85;
 }
-body:not(.imp-calm) .card::before { top: 0.15rem; left: 0.15rem; }
-body:not(.imp-calm) .card::after { top: 0.15rem; right: 0.15rem; transform: scaleX(-1); }
+body:not(.imp-calm) .card::before { top: 0.2rem; left: 0.2rem; }
+body:not(.imp-calm) .card::after { top: 0.2rem; right: 0.2rem; transform: scaleX(-1); }
 
 .booking {
   background: var(--imp-navy);
-  color: var(--imp-ivory);
-  border: 1.5px solid var(--imp-gold);
+  color: var(--imp-text);
+  border: 1px solid var(--imp-gold);
+  border-radius: 2px;
+  padding: 2.5rem 2rem;
 }
-.booking h2 { color: var(--imp-gold-light); }
+.booking h2 { color: var(--imp-gold-light); margin-bottom: 1rem; }
+.booking p { max-width: var(--imp-measure); }
 
 .note { color: var(--imp-parchment); }
 
 footer {
   background: var(--imp-navy-deep);
   color: var(--imp-parchment);
-  padding: 2.5rem 0 3.25rem;
+  padding: 3.25rem 0 3.75rem;
   position: relative;
+  font-size: 1.05rem;
+}
+
+footer .site-pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1.25rem;
+  list-style: none;
+  margin: 1.1rem 0 0;
+  padding: 0;
 }
 
 footer .site-pages a { color: var(--imp-gold-light); }
 
-/* Filigree above the footer on literary pages */
 body:not(.imp-calm) footer .wrap::before {
   content: "";
   display: block;
-  width: min(100%, 36rem);
-  height: 3.5rem;
-  margin: 0 0 1.5rem;
+  width: min(100%, 22rem);
+  height: 3.25rem;
+  margin: 0 0 1.75rem;
   background: url("/ornaments/filigree.svg") no-repeat left center / contain;
 }
 
 .imp-footer-marks {
   display: flex;
   align-items: center;
-  gap: 1.1rem;
-  margin: 1.1rem 0 0;
-}
-.imp-mark {
-  width: 1.75rem;
-  height: auto;
-}
-
-.imp-crest,
-.imp-ufo-crest,
-.imp-seal,
-.imp-monogram,
-.imp-columns {
-  display: block;
+  gap: 1.25rem;
+  margin: 1.5rem 0 0;
 }
 
 .imp-crest {
-  width: 8.5rem;
+  width: 7.5rem;
   height: auto;
-  margin: 0 auto 1.5rem;
+  margin: 0 auto 1.75rem;
+  display: block;
 }
 
 .imp-ufo-crest {
-  width: 6.5rem;
+  width: 6rem;
   height: auto;
-  margin: 0 auto 1.25rem;
+  margin: 0 auto 1.5rem;
+  display: block;
 }
 
-.imp-monogram {
-  width: 3.25rem;
-  height: auto;
-  margin: 1rem 0 0;
-}
-
-.imp-seal {
-  width: 4.5rem;
-  height: auto;
-  margin: 1rem 0 0;
-}
+.imp-monogram { width: 3.25rem; height: auto; }
+.imp-seal { width: 4.25rem; height: auto; }
+.imp-mark { width: 1.7rem; height: auto; }
 
 .imp-motto {
-  max-width: 40rem;
-  margin: 0 0 1.25rem;
+  max-width: 38rem;
+  margin: 0 auto 1.6rem;
   font-style: italic;
-  font-size: 1.125rem;
-  color: var(--imp-ivory);
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: var(--imp-text);
+  line-height: 1.65;
 }
 
 .imp-motto i {
   display: block;
   font-style: italic;
   color: var(--imp-gold-light);
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.3rem;
 }
 
 .imp-motto-src {
   display: block;
-  margin-top: 0.35rem;
+  margin-top: 0.4rem;
   font-style: normal;
-  font-size: 0.95rem;
+  font-size: 0.98rem;
   color: var(--imp-parchment);
 }
 
 .dossier-label {
   display: inline-block;
-  margin: 0 0 1.25rem;
-  padding: 0.45rem 0.9rem;
-  border: 1.5px solid var(--imp-gold);
+  margin: 0 0 1.5rem;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--imp-gold);
   font-family: Cinzel, "Times New Roman", serif;
-  font-size: 0.8rem;
-  font-weight: 400;
-  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--imp-gold-light);
 }
 
-/* Side columns on the home hero; hidden on phones */
-.hero-imperial {
-  position: relative;
+/* Home hero: crest, title, motto and lead share one centered axis.
+   Pillars stand just outside that measure, not at the far edges of the page. */
+.hero-imperial { position: relative; text-align: center; }
+.hero-imperial .wrap { position: relative; }
+.hero-imperial .lead,
+.hero-imperial .imp-motto,
+.hero-imperial .status {
+  margin-left: auto;
+  margin-right: auto;
 }
-.hero-imperial .wrap {
-  position: relative;
-}
-@media (min-width: 900px) {
-  .hero-imperial .wrap {
-    padding-left: 5rem;
-    padding-right: 5rem;
-  }
-  .hero-imperial .wrap::before,
-  .hero-imperial .wrap::after {
+.hero-imperial .lead { text-align: left; }
+
+@media (min-width: 960px) {
+  .hero-imperial::before,
+  .hero-imperial::after {
     content: "";
     position: absolute;
-    top: 1rem;
-    width: 3.2rem;
-    height: 14rem;
+    top: 50%;
+    width: 3rem;
+    height: 16rem;
+    transform: translateY(-50%);
     background: url("/ornaments/column.svg") no-repeat center / contain;
     pointer-events: none;
+    opacity: 0.7;
   }
-  .hero-imperial .wrap::before { left: 0; }
-  .hero-imperial .wrap::after { right: 0; }
+  .hero-imperial::before { left: max(1.25rem, calc(50% - 26rem)); }
+  .hero-imperial::after { right: max(1.25rem, calc(50% - 26rem)); }
 }
 
-/* Calm mode: /gamut and health pages. Ivory ground, navy headings, plain body.
-   No ornaments, no starfield, no motion. No gold body text on ivory. */
+/* Framed photographs and concept drawings */
+figure.cover,
+figure.hero-fig,
+figure.hero-art,
+.hero-art {
+  margin: 0 auto 1rem;
+  padding: 0;
+  max-width: 100%;
+}
+
+figure.cover img,
+figure.hero-fig img,
+figure.hero-art img,
+.hero-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  background: var(--imp-navy);
+  border: 1px solid var(--imp-gold);
+  border-radius: 2px;
+}
+
+figure.cover img {
+  aspect-ratio: 16 / 9;
+  object-position: center;
+}
+
+figure.hero-fig img {
+  aspect-ratio: 3 / 4;
+  object-position: center top;
+  max-width: 28rem;
+  margin: 0 auto;
+}
+
+figure.hero-art img,
+.hero-art img,
+.hero-art svg {
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: transparent;
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.hero-art {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+  height: auto;
+  margin: 2rem auto 0;
+}
+
+figcaption {
+  margin: 0.65rem 0 0;
+  font-size: 0.98rem;
+  color: var(--imp-parchment);
+}
+
+/* Calm mode: ivory ground, no starfield, no ornaments, plain unhurried body. */
 body.imp-calm {
   background-color: var(--imp-ivory);
   background-image: none;
@@ -567,7 +775,10 @@ body.imp-calm main .lead,
 body.imp-calm main .instruction,
 body.imp-calm main .status,
 body.imp-calm main .note {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-family: "EB Garamond", Garamond, "Times New Roman", serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.7;
   letter-spacing: 0;
   color: var(--imp-ink);
 }
@@ -577,30 +788,15 @@ body.imp-calm h2,
 body.imp-calm h3 {
   font-family: Cinzel, "Times New Roman", serif;
   color: var(--imp-navy);
-  letter-spacing: 0.06em;
+  letter-spacing: 0.035em;
 }
 
 body.imp-calm a { color: var(--imp-oxblood); }
 
-/* Navy panels and buttons on calm pages need ivory text, not body ink or oxblood links. */
-body.imp-calm .soon,
-body.imp-calm .soon p,
-body.imp-calm .soon h2,
-body.imp-calm .soon a,
-body.imp-calm .proto-link,
-body.imp-calm .proto-link:hover,
-body.imp-calm .proto-link:focus-visible,
-body.imp-calm .btn-back,
-body.imp-calm .btn-back span,
-body.imp-calm .btn-action,
-body.imp-calm .btn-action span {
-  color: var(--imp-ivory);
-}
-
 body.imp-calm .card,
 body.imp-calm .steps li {
   background: var(--imp-parchment);
-  border: 1.5px solid var(--imp-navy);
+  border: 1px solid var(--imp-navy);
   color: var(--imp-ink);
 }
 
@@ -622,19 +818,12 @@ body.imp-calm .hero .notice,
 body.imp-calm .hero .notice p,
 body.imp-calm .proto-note,
 body.imp-calm .proto-note p {
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   font-weight: 600;
-  line-height: 1.55;
+  line-height: 1.6;
   color: var(--imp-ink);
 }
-body.imp-calm footer,
-body.imp-calm footer p,
-body.imp-calm footer .note,
-body.imp-calm footer li {
-  color: var(--imp-parchment);
-}
 
-/* Header and footer stay imperial (navy) even on calm pages. */
 body.imp-calm header.site,
 body.imp-calm footer {
   background: var(--imp-navy);
@@ -645,6 +834,35 @@ body.imp-calm header.site nav a { color: var(--imp-ivory); }
 body.imp-calm header.site nav a:hover,
 body.imp-calm header.site nav a:focus-visible,
 body.imp-calm footer .site-pages a { color: var(--imp-gold-light); }
+
+body.imp-calm footer,
+body.imp-calm footer p,
+body.imp-calm footer .note,
+body.imp-calm footer li {
+  color: var(--imp-parchment);
+}
+
+body.imp-calm .soon,
+body.imp-calm .soon p,
+body.imp-calm .soon h2,
+body.imp-calm .soon a,
+body.imp-calm .proto-link,
+body.imp-calm .proto-link:hover,
+body.imp-calm .proto-link:focus-visible,
+body.imp-calm .btn-back,
+body.imp-calm .btn-back span,
+body.imp-calm .btn-action,
+body.imp-calm .btn-action span {
+  color: var(--imp-ivory);
+}
+
+body.imp-calm .lead::first-letter {
+  float: none;
+  font-size: inherit;
+  line-height: inherit;
+  padding: 0;
+  color: inherit;
+}
 
 *,
 *::before,
@@ -658,9 +876,46 @@ body.imp-calm footer .site-pages a { color: var(--imp-gold-light); }
   }
 }
 
-@media (max-width: 389px) {
-  h1 { font-size: 2.2rem; }
+/* Hico chapter opening is centered on the same axis as the crest. */
+.guide-opening > .imp-ufo-crest,
+.guide-opening > h1,
+.guide-opening > .imp-motto {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
 }
-@media (min-width: 700px) {
-  h1 { font-size: 3.433rem; }
+.guide-opening > h1 {
+  border-bottom: none;
+}
+.guide-opening > h1::after {
+  content: "";
+  display: block;
+  width: min(100%, 22rem);
+  height: 2.2rem;
+  margin: 1.15rem auto 0;
+  background: url("/ornaments/divider-laurel.svg") no-repeat center / contain;
+}
+.page-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.4rem;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0.85rem 0;
+}
+.page-nav a {
+  white-space: normal;
+  line-height: 1.4;
+}
+.character-grid {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+@media (min-width: 800px) {
+  .character-grid {
+    grid-template-columns: minmax(12rem, 22rem) 1fr;
+    gap: 2.5rem 3rem;
+  }
 }

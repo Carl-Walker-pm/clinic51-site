@@ -5,7 +5,7 @@
   background: #B8912F;
   color: #0B1328;
   padding: 1.1rem 0 1.2rem;
-  border-bottom: 1px solid #5A3A7A;
+  border-bottom: 1px solid #B8912F;
 }
 
 .fiction-label {
@@ -49,7 +49,7 @@
   height: auto;
   max-width: 100%;
   border-radius: 12px;
-  border: 1px solid #5A3A7A;
+  border: 1px solid #B8912F;
   background: #14213D;
 }
 
@@ -141,7 +141,7 @@ figcaption {
 }
 
 .page-nav {
-  border-bottom: 1px solid #5A3A7A;
+  border-bottom: 1px solid #B8912F;
   padding: 0.85rem 0;
 }
 

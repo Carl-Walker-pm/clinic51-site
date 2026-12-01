@@ -1,0 +1,7 @@
+/* Modest reading comfort for Club51 sample pages. Does not restyle the app chrome. */
+main p { line-height: 1.7; max-width: 70ch; }
+main { padding-top: 2rem; padding-bottom: 3rem; }
+h1 { letter-spacing: 0.03em; }
+.imp-motto { margin: 1rem 0 1.25rem; font-style: italic; line-height: 1.65; max-width: 40rem; }
+.imp-motto i { display: block; margin-bottom: 0.25rem; }
+.imp-motto-src { display: block; margin-top: 0.35rem; font-style: normal; font-size: 0.95rem; }
