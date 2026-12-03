@@ -555,6 +555,10 @@ main p,
   .cards > li:nth-child(5):last-child {
     grid-column: 4 / span 2;
   }
+  /* Six-card set: keep the last card the same width as the others */
+  .cards > li:nth-child(6):last-child {
+    grid-column: span 2;
+  }
 }
 
 /* Four corners from Kojima's flourish, mirrored in CSS only. */

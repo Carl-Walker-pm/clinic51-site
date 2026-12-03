@@ -80,7 +80,7 @@
       "/the-house/",
       "The House"
     ],
-    "hatnote": "This page names the five departments of Clinic 51 as parts of one concept. For the house as a whole, see <a href=\"/the-house/\">The House</a>.",
+    "hatnote": "This page names the six departments of Clinic 51 as parts of one concept. For the house as a whole, see <a href=\"/the-house/\">The House</a>.",
     "related": [
       [
         "/the-house/",
@@ -282,8 +282,47 @@
         "The Departments of the House"
       ],
       [
-        "/departments/dental/",
-        "The Dental Department"
+        "/departments/gambling-support/",
+        "The Gambling Support Department"
+      ],
+      [
+        "/the-house/",
+        "The House"
+      ],
+      [
+        "/booking/",
+        "Booking"
+      ]
+    ]
+  },
+  "/departments/gambling-support/": {
+    "crumbs": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/departments/",
+        "Departments"
+      ],
+      [
+        null,
+        "Gambling support"
+      ]
+    ],
+    "part_of": [
+      "/departments/",
+      "The Departments of the House"
+    ],
+    "hatnote": "This page describes Gambling support as a part of the Clinic 51 concept. For the other departments, see <a href=\"/departments/\">The Departments of the House</a>.",
+    "related": [
+      [
+        "/departments/",
+        "The Departments of the House"
+      ],
+      [
+        "/departments/psychotherapy/",
+        "The Psychotherapy Department"
       ],
       [
         "/the-house/",
