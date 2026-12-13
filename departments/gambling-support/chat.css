@@ -1,0 +1,79 @@
+/* Gambling support: Phase 0 scripted button chat. Matches the imperial look of the page. */
+.gs-chat[hidden], .gs-chat-section[hidden] { display: none; }
+
+.gs-chat {
+  max-width: var(--imp-measure, 68ch);
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  background: var(--imp-navy, #14213D);
+  color: var(--imp-text, #D9CDB0);
+  border: 1px solid var(--imp-gold, #B8912F);
+  border-radius: 2px;
+}
+
+.gs-chat .gs-title {
+  font-family: Cinzel, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: clamp(1.25rem, 3.5vw, 1.6rem);
+  letter-spacing: 0.06em;
+  color: var(--imp-gold-light, #D4AF55);
+  margin: 0 0 1rem;
+  min-height: 0;
+}
+
+.gs-chat .gs-title:focus { outline: none; }
+.gs-chat .gs-title:focus-visible {
+  outline: 3px solid var(--imp-gold-light, #D4AF55);
+  outline-offset: 3px;
+}
+
+.gs-chat .gs-line { margin: 0 0 0.85rem; }
+
+.gs-chat a { color: var(--imp-gold-light, #D4AF55); }
+
+.gs-chat a:focus-visible,
+.gs-chat .gs-btn:focus-visible {
+  outline: 3px solid var(--imp-gold-light, #D4AF55);
+  outline-offset: 3px;
+}
+
+.gs-crisis-line {
+  margin: 1rem 0 0.5rem;
+  padding: 0.9rem 1rem;
+  border: 2px solid var(--imp-gold-light, #D4AF55);
+  color: var(--imp-ivory, #F4ECD8);
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.gs-crisis-number { font-size: 1.6rem; font-weight: 700; }
+
+.gs-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.gs-btn {
+  font: inherit;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  min-height: 44px;
+  padding: 0.55rem 1.1rem;
+  color: var(--imp-ivory, #F4ECD8);
+  background: var(--imp-navy-deep, #0B1328);
+  border: 1px solid var(--imp-gold, #B8912F);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.gs-btn:hover { border-color: var(--imp-gold-light, #D4AF55); color: var(--imp-gold-light, #D4AF55); }
+
+.gs-btn-crisis { border-color: var(--imp-gold-light, #D4AF55); }
+.gs-btn-restart { border-style: dashed; }
+
+@media (max-width: 480px) {
+  .gs-choices { flex-direction: column; }
+  .gs-btn { width: 100%; text-align: center; }
+}

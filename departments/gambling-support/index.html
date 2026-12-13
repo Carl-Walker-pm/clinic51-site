@@ -23,6 +23,7 @@
   <link rel="preload" href="/fonts/ebg-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/style.css" as="style">
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/departments/gambling-support/chat.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="33c99818-1a44-4f79-a855-fce120f2e61d"></script>
 </head>
 <body>
@@ -96,6 +97,11 @@
         <p>A reader who wishes to see the rest of the folio may turn to the <a href="/map/">catalogue of pages</a>. The leaf on <a href="/booking/">booking</a> states, again, that booking has not yet opened.</p>
       </div>
     </section>
+    <section id="gs-chat-section" class="gs-chat-section" aria-label="Guided chat" hidden>
+      <div class="wrap">
+        <div id="gs-chat" class="gs-chat" role="region" aria-labelledby="gs-chat-h" hidden></div>
+      </div>
+    </section>
     <nav class="dept-turn" aria-label="Neighbouring departments">
       <div class="wrap">
         <a class="turn prev" href="/departments/speech-therapy/">Previous: The Speech Therapy Department</a>
@@ -155,5 +161,6 @@
     </div>
   </footer>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c13f20d6-bdd0-4fa6-90cb-39bbf5c5a12a"></script>
+<script defer src="/departments/gambling-support/chat.js"></script>
 </body>
 </html>
