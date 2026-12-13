@@ -100,3 +100,90 @@
   margin-top: 0.65rem;
   font-size: 0.9rem;
 }
+
+/* Useful-page additions: one-column craft guides, lists, checklist. */
+.section-intro { margin: 0 0 1rem; }
+
+.plain,
+.jump,
+.checklist {
+  margin: 0 0 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.plain li,
+.checklist li { margin-bottom: 0.4rem; }
+
+.jump {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.jump a {
+  display: inline-block;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid #B8912F;
+  border-radius: 999px;
+}
+
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.checklist li {
+  padding-left: 1.9rem;
+  position: relative;
+}
+
+.checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  width: 1.05rem;
+  height: 1.05rem;
+  border: 2px solid #B8912F;
+  border-radius: 3px;
+}
+
+.mistakes-h { margin-top: 1.75rem; }
+
+.soon a { color: #0B1328; text-decoration: underline; }
+.soon p + p { margin-top: 0.75rem; }
+
+.cards.crafts { grid-template-columns: 1fr; gap: 1.5rem; }
+
+.cards.crafts > li,
+.cards.crafts > li:last-child,
+.cards.crafts > li:last-child:nth-child(odd),
+.cards.crafts > li:last-child:nth-child(3n + 1),
+.cards.crafts > li:last-child:nth-child(3n + 2),
+.cards.crafts > li:nth-last-child(2):nth-child(3n + 1) {
+  grid-column: 1 / -1;
+  max-width: none;
+  width: auto;
+  justify-self: stretch;
+}
+
+.craft h3 { font-size: 1.4rem; }
+.craft-what { margin-bottom: 1rem; }
+.craft h4 { margin: 0 0 0.4rem; font-size: 1rem; color: #E8C658; }
+.craft ol,
+.craft ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+.craft li { margin-bottom: 0.35rem; }
+
+@media (min-width: 900px) {
+  .craft-cols {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+
+.card .craft-what { margin-bottom: 1.25rem; }
+.craft h4 { font-size: 1.05rem; }
