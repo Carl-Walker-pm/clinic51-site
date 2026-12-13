@@ -21,7 +21,7 @@
       ],
       choices: [
         { label: "Start", to: "q_time" },
-        { label: "Talk to the clinic", to: "clinic" }
+        { label: "About the clinic", to: "clinic" }
       ]
     },
     q_time: {
@@ -70,7 +70,7 @@
         { label: "Using blocking tools", to: "step_blocking" },
         { label: "Talking to someone you trust", to: "step_talk" },
         { label: "Taking breaks", to: "step_breaks" },
-        { label: "Talk to the clinic", to: "clinic" }
+        { label: "About the clinic", to: "clinic" }
       ]
     },
     step_limits: {
@@ -107,7 +107,7 @@
       stepBack: true
     },
     clinic: {
-      heading: "Talk to the clinic",
+      heading: "About the clinic",
       lines: [
         "Clinic 51 has not opened booking yet, and this site does not take requests or offer visits.",
         "The booking page explains where things stand."
@@ -164,6 +164,7 @@
       box.appendChild(a);
       box.appendChild(document.createTextNode(" (US Suicide & Crisis Lifeline)"));
       root.appendChild(box);
+      root.appendChild(el("p", "gs-line", "If you are in immediate danger, contact local emergency services."));
     }
 
     if (s.links) {
